@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "mobile",
-  "lastUpdated": "2026-11-28 22:45:46",
-  "count": 4578,
+  "lastUpdated": "2026-11-29 21:49:10",
+  "count": 4600,
   "images": {
     "wallpaper/mobile/IP形象/乌萨奇/乌萨奇&小八&小熊_睡衣裹被贴贴.png": {
       "category": "IP形象",
@@ -133427,7 +133427,7 @@
           "半身",
           "夜景"
         ],
-        "description": "图片展示了一位穿着豹纹吊带裙的女性，背景为夜晚的城市街道。",
+        "description": "图片展示了一位穿着豹纹吊带的女性，背景为夜晚的城市街道。",
         "filenameSuggestions": [
           "豹纹吊带裙半身.jpg"
         ],
@@ -133462,15 +133462,18 @@
         "keywords": [
           "赛车",
           "奥迪",
-          "赛车场"
+          "四轮驱动",
+          "固特异",
+          "博世",
+          "壳牌"
         ],
-        "description": "一辆白色的奥迪赛车停在路边，车身上有黑色和橙色的条纹装饰。",
+        "description": "一辆白色的奥迪四轮驱动赛车停在路边，车身有红色和黑色的条纹装饰，车头上有固特异、博世和壳牌的标志。",
         "filenameSuggestions": [
-          "白色奥迪赛车.jpg"
+          "赛车.jpg"
         ],
-        "displayTitle": "白色奥迪赛车",
+        "displayTitle": "赛车",
         "confidence": 0.9,
-        "reasoning": "R2",
+        "reasoning": "R4",
         "path": "wallpaper/mobile/通用/通用/0a29158b8d6840e79e9fa65e08f56c0d.jpeg",
         "aiFilename": "0a29158b8d6840e79e9fa65e08f56c0d.jpeg"
       }
@@ -133532,15 +133535,15 @@
         "secondary": "风景",
         "third": "花卉",
         "keywords": [
-          "蓝花树",
-          "蓝天",
-          "阳光"
+          "自然光",
+          "暖色调",
+          "高饱和"
         ],
-        "description": "一棵开满蓝色花朵的树木，背景是蓝天和阳光。",
+        "description": "一棵开满紫色花朵的树木，背景是蓝天。",
         "filenameSuggestions": [
-          "蓝花树.jpg"
+          "紫藤花树.jpg"
         ],
-        "displayTitle": "蓝花树",
+        "displayTitle": "紫藤花树",
         "confidence": 0.9,
         "reasoning": "R3",
         "path": "wallpaper/mobile/风景/花卉/0ad5bdc3b62b45d39d65baee90341c8f.jpeg",
@@ -133575,7 +133578,7 @@
           "黑色袜装",
           "半身"
         ],
-        "description": "一位女性坐在椅子上，穿着黑色上衣、灰色短裙和黑色袜装。",
+        "description": "图片中展示了一位穿着黑色上衣、灰色短裙和黑色袜装的女性坐在椅子上，背景中有书架、打印机和其他办公用品。",
         "filenameSuggestions": [
           "长发 黑色上衣 灰色短裙 黑色袜装 半身.jpg"
         ],
@@ -133612,11 +133615,11 @@
           "建筑",
           "高楼"
         ],
-        "description": "图片展示了一座高耸的大楼，背景是城市的其他建筑物。",
+        "description": "图片展示了一座城市的建筑群，其中一座高楼位于中心位置。",
         "filenameSuggestions": [
-          "帝国大厦.jpg"
+          "城市景观.jpg"
         ],
-        "displayTitle": "帝国大厦",
+        "displayTitle": "城市景观",
         "confidence": 0.9,
         "reasoning": "R3",
         "path": "wallpaper/mobile/风景/城市/0c2e23e6822d414ca58418873abfe417.jpeg",
@@ -133649,11 +133652,11 @@
           "针织衫",
           "半身"
         ],
-        "description": "图片展示了一位穿着白色高领毛衣的女性，她的头发是长直发。",
+        "description": "图片展示了一位穿着白色针织衫的女性，她有一头长发。",
         "filenameSuggestions": [
-          "白色毛衣半身.jpg"
+          "白色针织衫半身.jpg"
         ],
-        "displayTitle": "白色毛衣半身",
+        "displayTitle": "白色针织衫半身",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/半身/0c4a048b2d08464aa5dc4eec52966fad.jpeg",
@@ -133688,9 +133691,9 @@
         ],
         "description": "图片展示了一位穿着黑色连衣裙的女性，她有着长头发。",
         "filenameSuggestions": [
-          "黑色连衣裙半身.jpg"
+          "黑色连衣裙长发半身.jpg"
         ],
-        "displayTitle": "黑色连衣裙半身",
+        "displayTitle": "黑色连衣裙长发半身",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/半身/0c04fb4741b44c9a970211e99ee9e38c.jpeg",
@@ -133719,14 +133722,15 @@
         "secondary": "萌宠",
         "third": "猫咪",
         "keywords": [
-          "萌宠",
-          "猫咪"
+          "豹子",
+          "攀爬",
+          "树干"
         ],
-        "description": "一只带有黑色斑点的黄色毛皮的猫在褐色的树干上行走。",
+        "description": "一只豹子在树干上攀爬，背景是蓝天。",
         "filenameSuggestions": [
-          "豹纹猫.jpg"
+          "豹子攀爬.jpg"
         ],
-        "displayTitle": "豹纹猫",
+        "displayTitle": "豹子攀爬",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/萌宠/猫咪/0d078c47674a472d91479a000e67245b.jpeg",
@@ -133829,16 +133833,14 @@
         "secondary": "插画",
         "third": "通用",
         "keywords": [
-          "长发",
           "连衣裙",
-          "全身构图",
-          "侧颜"
+          "全身构图"
         ],
-        "description": "图中有一男一女，女子穿着白色连衣裙，金色长发盘起，两人为全身构图，侧颜。",
+        "description": "图中有一男一女，女子穿着白色连衣裙，男子穿着黑色西装。",
         "filenameSuggestions": [
-          "白色礼服侧颜.jpg"
+          "白色礼服.jpg"
         ],
-        "displayTitle": "白色礼服侧颜",
+        "displayTitle": "白色礼服",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/插画/通用/0e4b8701baba4481bc9d2fe72c227209.jpeg",
@@ -133869,9 +133871,10 @@
         "keywords": [
           "日落",
           "海滨",
-          "海洋"
+          "海洋",
+          "沙滩"
         ],
-        "description": "图片展示了一个日落时的海滨景色，可以看到平静的海面和远处的船只。",
+        "description": "图片展示了一个日落时的海滨景色，海水平静，天空中有云彩，沙滩上有一些椅子和躺椅。",
         "filenameSuggestions": [
           "日落海滨.jpg"
         ],
@@ -133904,18 +133907,18 @@
         "secondary": "动漫",
         "third": "多啦A梦",
         "keywords": [
+          "动漫",
           "多啦A梦",
           "游泳",
-          "泳池",
-          "蓝天白云"
+          "泳池"
         ],
-        "description": "图片展示了一个卡通人物多啦A梦在游泳池里游泳的场景，背景是蓝天白云。",
+        "description": "图片展示了一个卡通人物多啦A梦在游泳池里漂浮的场景。",
         "filenameSuggestions": [
           "多啦A梦游泳.jpg"
         ],
         "displayTitle": "多啦A梦游泳",
         "confidence": 0.9,
-        "reasoning": "R2 动漫与插画：根据画面中的卡通人物多啦A梦进行分类。",
+        "reasoning": "R2 动漫与插画: 图片中的卡通人物是已知的动漫角色多啦A梦。",
         "path": "wallpaper/mobile/动漫/多啦A梦/1b29744d669e453288e2df52b90508f2.jpeg",
         "aiFilename": "1b29744d669e453288e2df52b90508f2.jpeg"
       }
@@ -133946,7 +133949,7 @@
           "连衣裙",
           "黑色"
         ],
-        "description": "图片展示了一位穿着黑色连衣裙的女性，她站在白色背景前。",
+        "description": "图片展示了一位穿着黑色连衣裙的女性半身像。",
         "filenameSuggestions": [
           "黑色连衣裙半身.jpg"
         ],
@@ -133979,8 +133982,7 @@
         "secondary": "风景",
         "third": "星空",
         "keywords": [
-          "宇宙",
-          "星球",
+          "地球",
           "星空"
         ],
         "description": "图片展示了一个地球在星空中的景象。",
@@ -134017,14 +134019,15 @@
         "third": "建筑",
         "keywords": [
           "古建",
-          "森林",
-          "雾气"
+          "建筑",
+          "传统",
+          "中国风"
         ],
-        "description": "图片展示了一片被雾气笼罩的古建筑群，屋顶为黑色瓦片，建筑周围有树木环绕。",
+        "description": "图片展示了一片古老的建筑群，具有典型的中国传统建筑风格，屋顶为黑色瓦片，墙壁为白色，周围环绕着绿色的树木。",
         "filenameSuggestions": [
-          "古建森林.jpg"
+          "古建建筑.jpg"
         ],
-        "displayTitle": "古建森林",
+        "displayTitle": "古建建筑",
         "confidence": 0.9,
         "reasoning": "R3",
         "path": "wallpaper/mobile/风景/建筑/1d95394d55a046f086c21003e7cdcd50.jpeg",
@@ -134130,8 +134133,7 @@
         "third": "通用",
         "keywords": [
           "萌宠",
-          "小松鼠",
-          "花朵"
+          "通用"
         ],
         "description": "一只小松鼠站在草地上，头上戴着一朵红色的花。",
         "filenameSuggestions": [
@@ -134207,7 +134209,7 @@
           "连衣裙",
           "全身构图"
         ],
-        "description": "图片展示了一位穿着紫色连衣裙的女性背影，她站在一片紫色的花田中。",
+        "description": "一位穿着紫色连衣裙的女性背影，站在花田中。",
         "filenameSuggestions": [
           "长发 连衣裙 全身构图.jpg"
         ],
@@ -134244,7 +134246,7 @@
           "背影",
           "冬日雪景"
         ],
-        "description": "图片展示了一个穿着黑色衣服的人走在雪地上，留下了一串脚印，远处有一座红色的小房子。",
+        "description": "图片展示了一个穿着黑色长袍的人走在雪地上，留下了一串脚印，背景是广阔的雪地和远处的房屋。",
         "filenameSuggestions": [
           "雪地脚印.jpg"
         ],
@@ -134280,11 +134282,11 @@
           "连衣裙",
           "半身"
         ],
-        "description": "图片中展示了一位穿着粉色花色连衣裙的女性，她站在舞台上手持麦克风。",
+        "description": "图片展示了一位穿着粉色印花连衣裙的女性，背景为粉色羽毛装饰。",
         "filenameSuggestions": [
-          "粉色花色连衣裙半身.jpg"
+          "粉色印花连衣裙半身.jpg"
         ],
-        "displayTitle": "粉色花色连衣裙半身",
+        "displayTitle": "粉色印花连衣裙半身",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/半身/2be12a6d92644f9e85c43883cf3c294e.jpeg",
@@ -138391,7 +138393,7 @@
           "海洋",
           "天空"
         ],
-        "description": "图片展示了一个岛屿和一群飞翔的海鸟，背景是广阔的天空和海洋。",
+        "description": "图片展示了一个岛屿和一群飞翔的海鸟，背景是海洋和天空。",
         "filenameSuggestions": [
           "岛屿与飞鸟.jpg"
         ],
@@ -138499,10 +138501,10 @@
         "third": "卡通角色",
         "keywords": [
           "像素艺术",
-          "键盘",
+          "键盘艺术",
           "卡通角色"
         ],
-        "description": "图片展示了一个带有彩色背光的机械键盘，键帽上印有各种像素风格的卡通角色图案。",
+        "description": "图片展示了一个带有彩色背光的机械键盘，键帽上有各种像素风格的卡通角色图案。",
         "filenameSuggestions": [
           "像素键盘艺术.jpg"
         ],
@@ -151958,7 +151960,7 @@
           "泳池",
           "棕榈树"
         ],
-        "description": "图片展示了一个海滨度假村的景色，包括蓝色的游泳池、躺椅和遮阳伞，背景是碧绿的大海。",
+        "description": "图片展示了一个海滨度假村的景色，包括蓝色的游泳池、躺椅和棕榈树。",
         "filenameSuggestions": [
           "海滨度假村.jpg"
         ],
@@ -152034,7 +152036,7 @@
           "全身构图",
           "夜景"
         ],
-        "description": "图片中有一个穿着白色连衣裙的长发女孩坐在地板上，旁边有一只黑色的猫。背景是夜晚的城市景观。",
+        "description": "图片展示了一位穿着白色连衣裙的长发女子坐在地板上，旁边有一只黑色的猫。背景是夜晚的城市景观。",
         "filenameSuggestions": [
           "长发 白色连衣裙 少女与猫 居中构图 夜景.jpg"
         ],
@@ -152067,14 +152069,14 @@
         "secondary": "插画",
         "third": "创意",
         "keywords": [
-          "插画",
-          "创意"
+          "手指",
+          "手机"
         ],
-        "description": "图片展示了一只手拿着一部智能手机，屏幕显示为蓝色。",
+        "description": "两只手，一只手持蓝色屏幕的手机，另一只手指向手机。",
         "filenameSuggestions": [
-          "蓝色屏幕手机.jpg"
+          "手指手机.jpg"
         ],
-        "displayTitle": "蓝色屏幕手机",
+        "displayTitle": "手指手机",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/插画/创意/dd5bc68dd86549029f55c31df44ee431.jpeg",
@@ -152103,12 +152105,11 @@
         "secondary": "风景",
         "third": "森林",
         "keywords": [
-          "自然风光",
-          "绿色植被",
-          "雾气",
-          "树木"
+          "森林",
+          "草地",
+          "自然风光"
         ],
-        "description": "图片展示了一片绿色的草地和远处的树林，背景中有雾气弥漫。",
+        "description": "一片绿色的草地，远处是茂密的树林。",
         "filenameSuggestions": [
           "森林草地.jpg"
         ],
@@ -153334,7 +153335,7 @@
           "连衣裙",
           "衬衫"
         ],
-        "description": "图片中有两个人在空中做体操动作，背景是蓝天白云。",
+        "description": "图片中有两个人在空中做动作，背景是蓝天白云。",
         "filenameSuggestions": [
           "云层之上.jpg"
         ],
@@ -153373,7 +153374,7 @@
         ],
         "description": "图片展示了一位穿着绿色印花连衣裙的女性，背景为白色门和灰色墙壁。",
         "filenameSuggestions": [
-          "绿色印花连衣裙.jpg"
+          "绿色印花连衣裙全身构图.jpg"
         ],
         "displayTitle": "绿色印花连衣裙",
         "confidence": 0.9,
@@ -153406,7 +153407,7 @@
         "keywords": [
           "坐以待币"
         ],
-        "description": "图片展示了一座金色的山峰，背景是云雾缭绕的山脉和天空。",
+        "description": "图片展示了一座金色的山峰，周围环绕着云雾，天空中有日出或日落的景象。",
         "filenameSuggestions": [
           "坐以待币.jpg"
         ],
@@ -153477,15 +153478,14 @@
         "third": "背影",
         "keywords": [
           "长发",
-          "背影",
           "连衣裙",
-          "高跟鞋"
+          "背影"
         ],
-        "description": "白色长袖连衣裙和高跟鞋的女性背影。",
+        "description": "白色连衣裙，长发，背影。",
         "filenameSuggestions": [
-          "背影 白色长袖连衣裙 高跟鞋.jpg"
+          "背影 白色连衣裙.jpg"
         ],
-        "displayTitle": "背影 白色长袖连衣裙 高跟鞋",
+        "displayTitle": "背影 白色连衣裙",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/背影/f60fc95370e245ec85b483f6c9c57307.jpeg",
@@ -153514,10 +153514,9 @@
         "secondary": "人像",
         "third": "全身构图",
         "keywords": [
-          "长发",
-          "米色上衣",
-          "牛仔裤",
           "短发",
+          "针织衫",
+          "牛仔裤",
           "全身构图"
         ],
         "description": "图片展示了一位穿着米色长袖上衣和深蓝色牛仔裤的女性，她留着短发，站在公交车上。",
@@ -153553,15 +153552,15 @@
         "secondary": "风景",
         "third": "通用",
         "keywords": [
-          "山峦",
           "黑白",
-          "通用"
+          "自然景观",
+          "山脉"
         ],
         "description": "这是一幅黑白照片，展示了一片连绵的山脉。",
         "filenameSuggestions": [
-          "山峦叠嶂.jpg"
+          "山峦.jpg"
         ],
-        "displayTitle": "山峦叠嶂",
+        "displayTitle": "山峦",
         "confidence": 0.9,
         "reasoning": "R3",
         "path": "wallpaper/mobile/风景/通用/f90fda27035f4c23bd52afcbbef0f7a7.jpeg",
@@ -153590,16 +153589,13 @@
         "secondary": "人像",
         "third": "背影",
         "keywords": [
-          "长发",
-          "背影",
-          "吊带背心",
-          "牛仔短裤"
+          "背影"
         ],
-        "description": "图中是一位穿着白色吊带背心和蓝色牛仔短裤的女性背影。",
+        "description": "图片展示了一个女性的背影，她穿着白色背心和牛仔短裤，头发扎成丸子头。",
         "filenameSuggestions": [
-          "背影·吊带背心牛仔短裤.jpg"
+          "背影.jpg"
         ],
-        "displayTitle": "背影·吊带背心牛仔短裤",
+        "displayTitle": "背影",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/背影/f261b6fb0e0743bab38035c9421b8555.jpeg",
@@ -153632,11 +153628,11 @@
           "西装",
           "全身构图"
         ],
-        "description": "几位身着西装的人物，背景为白色。",
+        "description": "图中展示了几位穿着西装的人物，背景为白色。",
         "filenameSuggestions": [
-          "商务人士插画.jpg"
+          "西装男士插画.jpg"
         ],
-        "displayTitle": "商务人士插画",
+        "displayTitle": "西装男士插画",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/插画/f348365ad1b14a80b09c2fbe78daf306.jpeg",
@@ -153666,15 +153662,15 @@
         "third": "全身构图",
         "keywords": [
           "长发",
-          "粉色上衣",
-          "黑色短裤",
+          "上衣",
+          "短裤",
           "全身构图"
         ],
-        "description": "图片展示了一位穿着粉色上衣和黑色短裤的女性，背景是蓝天白云。",
+        "description": "图片中展示了一位穿着粉色上衣和黑色短裤的女性，背景为蓝天白云。",
         "filenameSuggestions": [
-          "长发 粉色上衣 黑色短裤 全身构图.jpg"
+          "长发粉色上衣黑色短裤.jpg"
         ],
-        "displayTitle": "长发 粉色上衣 黑色短裤 全身构图",
+        "displayTitle": "长发粉色上衣黑色短裤",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/全身构图/f811447bc94e4e798afa4e6face2fc21.jpg",
@@ -153704,7 +153700,7 @@
         "third": "通用",
         "keywords": [
           "圣诞树",
-          "装饰",
+          "装饰品",
           "灯光"
         ],
         "description": "一棵装饰着黄色和绿色饰品的圣诞树。",
@@ -153713,7 +153709,7 @@
         ],
         "displayTitle": "圣诞树",
         "confidence": 0.9,
-        "reasoning": "R4",
+        "reasoning": "R2",
         "path": "wallpaper/mobile/通用/通用/fa41e9b6a8dc4d59bad6021c88587f12.jpeg",
         "aiFilename": "fa41e9b6a8dc4d59bad6021c88587f12.jpeg"
       }
@@ -153744,7 +153740,7 @@
           "白色连衣裙",
           "全身构图"
         ],
-        "description": "图片中展示了一位穿着白色连衣裙的长发女性，坐在沙发上，背景是白色的窗帘和窗户。",
+        "description": "一位穿着白色连衣裙的长发女性坐在沙发上，背景是窗户。",
         "filenameSuggestions": [
           "长发 白色连衣裙 全身构图.jpg"
         ],
@@ -153778,15 +153774,13 @@
         "third": "特写",
         "keywords": [
           "长发",
-          "黑色上衣",
-          "白色领口",
           "特写"
         ],
-        "description": "图片中是一位长发女性，穿着黑色上衣和白色领口。",
+        "description": "图片展示了一位长发女性的特写。",
         "filenameSuggestions": [
-          "长发 黑色上衣 白色领口.jpg"
+          "长发女性特写.jpg"
         ],
-        "displayTitle": "长发 黑色上衣 白色领口",
+        "displayTitle": "长发女性特写",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/特写/fb0aa0403e27402f8ed63b1b56fd005f.jpeg",
@@ -153817,13 +153811,13 @@
         "keywords": [
           "海滨",
           "花朵",
-          "书籍"
+          "书本"
         ],
-        "description": "图片展示了一片海滨景色，前景有一束鲜花和一个放置着书的白色花盆。",
+        "description": "图片展示了一个海滨景观，前景有一本书和一些装饰性的花朵。",
         "filenameSuggestions": [
-          "海滨风光.jpg"
+          "海滨景色.jpg"
         ],
-        "displayTitle": "海滨风光",
+        "displayTitle": "海滨景色",
         "confidence": 0.9,
         "reasoning": "R3",
         "path": "wallpaper/mobile/风景/海滨/fb4561d47609452b801db475c267ab53.jpeg",
@@ -153855,7 +153849,7 @@
           "通用",
           "文字"
         ],
-        "description": "背景为蓝天白云和绿色草地，中间有粉色英文字母和粉色中文文字。",
+        "description": "背景为蓝天绿草，中间有英文粉色字体和中文粉色字体。",
         "filenameSuggestions": [
           "英文粉色字体.jpg"
         ],
@@ -153893,7 +153887,7 @@
           "夜晚",
           "街道"
         ],
-        "description": "图片展示了一个夜晚的街道场景，左侧是墙壁和树木，右侧是一排红色的自动售货机，上面摆放着各种颜色的饮料瓶。一个穿着红色上衣黄色短裤的小男孩站在自动售货机前。",
+        "description": "一个穿着红色上衣和黄色短裤的小男孩站在红色的自动售货机前，背景是夜晚的城市街道。",
         "filenameSuggestions": [
           "多啦A梦自动售货机.jpg"
         ],
@@ -153926,15 +153920,15 @@
         "secondary": "插画",
         "third": "动漫",
         "keywords": [
+          "插画",
           "动漫",
-          "赛车手",
-          "车库"
+          "赛车手"
         ],
-        "description": "图片展示了一名穿着休闲服装的男子站在一个带有“Oracle Red Bull Racing”标志的车库门口，背景中有其他工作人员和一辆印有Red Bull标志的赛车。",
+        "description": "画面展示了一名穿着休闲服装的男子站在赛车旁边，背景中有其他工作人员和赛车。",
         "filenameSuggestions": [
-          "赛车手动漫插画.jpg"
+          "赛车手插画.jpg"
         ],
-        "displayTitle": "赛车手动漫插画",
+        "displayTitle": "赛车手插画",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/插画/动漫/fcb34e5d103d492d8df67754743d5e5c.jpeg",
@@ -153967,11 +153961,11 @@
           "连衣裙",
           "半身"
         ],
-        "description": "图片展示了一位穿着白色吊带裙的女性，她坐在椅子上，背景中有绿色植物和一个画架。",
+        "description": "图片中有一位穿着白色连衣裙的女性，她坐在椅子上，背景是绿色的植物。",
         "filenameSuggestions": [
-          "白色吊带裙半身.jpg"
+          "白色连衣裙长发半身.jpg"
         ],
-        "displayTitle": "白色吊带裙半身",
+        "displayTitle": "白色连衣裙长发半身",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/半身/fcd2bc76b0b441069c7056be9e9b8e41.jpeg",
@@ -154000,17 +153994,18 @@
         "secondary": "风景",
         "third": "海滨",
         "keywords": [
-          "长发",
+          "全身构图",
           "背影",
-          "海滨"
+          "海滨",
+          "日落"
         ],
-        "description": "画面中可以看到一个身穿红色披风的骑马者的背影，背景是波涛汹涌的海浪。",
+        "description": "画面中可以看到一个身穿红色披风的骑马者，背景是波涛汹涌的海浪和夕阳下的天空。",
         "filenameSuggestions": [
           "骑马者海滨背影.jpg"
         ],
         "displayTitle": "骑马者海滨背影",
         "confidence": 0.9,
-        "reasoning": "R1",
+        "reasoning": "R3",
         "path": "wallpaper/mobile/风景/海滨/fdd88adc27d74988a6df3eacd4dce6ba.jpeg",
         "aiFilename": "fdd88adc27d74988a6df3eacd4dce6ba.jpeg"
       }
@@ -154042,13 +154037,14 @@
           "短裙",
           "侧颜"
         ],
-        "description": "图片中可以看到一位穿着白色开衫和粉色裙子的女性侧脸。",
+        "description": "图片中有一位穿着白色针织开衫和粉色短裙的女性，头发扎成丸子头，侧脸看向左侧。",
         "filenameSuggestions": [
-          "白色开衫粉色裙子侧颜.jpg"
+          "白色开衫粉色裙子侧颜1.jpg",
+          "白色开衫粉色裙子侧颜2.jpg"
         ],
         "displayTitle": "白色开衫粉色裙子侧颜",
         "confidence": 0.9,
-        "reasoning": "根据图片内容，这是一张展示人物侧面的照片，符合‘人像’类别中的‘侧颜’子类别。",
+        "reasoning": "R1",
         "path": "wallpaper/mobile/人像/侧颜/fea758cdf445449fbe3a88542751a56f.jpeg",
         "aiFilename": "fea758cdf445449fbe3a88542751a56f.jpeg"
       }
@@ -154079,13 +154075,14 @@
         "keywords": [
           "长发",
           "背影",
-          "黑白"
+          "黑色",
+          "长袍"
         ],
-        "description": "两个人在雪地上行走，背景是雪山。",
+        "description": "两个人物穿着黑色长袍在雪地中行走，背景是雪山。",
         "filenameSuggestions": [
-          "雪地双人背影.jpg"
+          "背影 黑色长袍.jpg"
         ],
-        "displayTitle": "雪地双人背影",
+        "displayTitle": "背影 黑色长袍",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/插画/氛围感/fec087fbb6c242529ba30a524b73e9ec.jpeg",
@@ -154117,10 +154114,10 @@
         "third": "二次元",
         "keywords": [
           "长发",
-          "卡通角色",
+          "动漫",
           "全身构图"
         ],
-        "description": "图片中有一个穿着白色T恤和蓝色裤子躺在草地上的二次元风格的女孩。",
+        "description": "图片展示了一位躺在草地上的动漫风格的女孩，旁边有一辆摩托车。",
         "filenameSuggestions": [
           "二次元少女.jpg"
         ],
@@ -154156,13 +154153,15 @@
         "third": "全身构图",
         "keywords": [
           "长发",
+          "黑色上衣",
+          "黑色短裤",
           "全身构图"
         ],
-        "description": "图片展示了一位穿着黑色上衣和短裤的女性，背景为城市街道。",
+        "description": "图片中是一位穿着黑色上衣和黑色短裤的女性，她有着长头发。",
         "filenameSuggestions": [
-          "长发黑衣全身.jpg"
+          "黑色上衣黑色短裤长发.jpg"
         ],
-        "displayTitle": "长发黑衣全身",
+        "displayTitle": "黑色上衣黑色短裤长发",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/全身构图/ffd097e300394fa89106943776e790bb.jpeg",
@@ -154196,13 +154195,13 @@
           "萌宠",
           "猫咪",
           "玻璃窗",
-          "雨水"
+          "雨天"
         ],
-        "description": "一只白色的小猫透过带有雨滴的玻璃窗望向外面。",
+        "description": "一只白色的小猫透过带有雨滴的玻璃窗向外看。",
         "filenameSuggestions": [
-          "玻璃窗前的小白猫.jpg"
+          "玻璃窗前的小猫.jpg"
         ],
-        "displayTitle": "玻璃窗前的小白猫",
+        "displayTitle": "玻璃窗前的小猫",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/萌宠/猫咪/77626b017905d6bf78748eb743cc7914.jpg",
@@ -154238,7 +154237,7 @@
           "短裤",
           "全身构图"
         ],
-        "description": "图片中展示了一位穿着黑色露肩上衣和黑色短裤的女性，她有着长头发。",
+        "description": "图片中是一位穿着黑色露肩上衣和黑色短裤的女性，她有一头长发。",
         "filenameSuggestions": [
           "黑色上衣短裤长发.jpg"
         ],
@@ -154274,16 +154273,16 @@
         "third": "火影忍者",
         "keywords": [
           "动漫",
-          "全身构图",
-          "黑白"
+          "黑白",
+          "全身构图"
         ],
-        "description": "图中有一个身穿黑色服装的人物站在岩石上，手持一把剑和一个盾牌。",
+        "description": "图中有一个身穿黑色衣服的角色站在岩石上，手持一把剑和一个盾牌。",
         "filenameSuggestions": [
-          "火影忍者 全身构图 黑白.jpg"
+          "火影忍者 黑白光影.jpg"
         ],
-        "displayTitle": "火影忍者 全身构图 黑白",
+        "displayTitle": "火影忍者 黑白光影",
         "confidence": 0.9,
-        "reasoning": "R2 动漫与插画: 图中的角色是《火影忍者》中的角色，属于动漫风格。",
+        "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/火影忍者/77626b01bab9856cead4b981537995a5.jpg",
         "aiFilename": "77626b01bab9856cead4b981537995a5.jpg"
       }
@@ -154312,13 +154311,15 @@
         "secondary": "风景",
         "third": "日落",
         "keywords": [
-          "日落"
+          "自然景观",
+          "日落",
+          "山川"
         ],
-        "description": "图片展示了一个日落的场景。",
+        "description": "图片展示了一幅美丽的山川日落景象。",
         "filenameSuggestions": [
-          "日落.jpg"
+          "山川日落.jpg"
         ],
-        "displayTitle": "日落",
+        "displayTitle": "山川日落",
         "confidence": 0.9,
         "reasoning": "R3",
         "path": "wallpaper/mobile/风景/日落/77626b01c0dee677e3d1cad252f04c4a.jpg",
@@ -154349,15 +154350,14 @@
         "secondary": "动漫",
         "third": "二次元",
         "keywords": [
-          "动漫",
           "二次元",
-          "晾衣服"
+          "全身构图"
         ],
-        "description": "图片展示了一个动漫风格的男性角色正在户外晾晒衣物。",
+        "description": "图片展示了一个穿着黑色衣服的二次元人物在晾晒衣物。",
         "filenameSuggestions": [
-          "动漫人物晾衣服.jpg"
+          "二次元人物全身构图.jpg"
         ],
-        "displayTitle": "动漫人物晾衣服",
+        "displayTitle": "二次元人物全身构图",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/二次元/77626b01c38544b12af74602b3a7cf6f.jpg",
@@ -154392,7 +154392,7 @@
           "地球",
           "星空"
         ],
-        "description": "图片展示了一部分地球在宇宙中的景象，背景是深邃的太空。",
+        "description": "图片展示了一片深蓝色的夜空背景，下方是蓝色调的地球半球。",
         "filenameSuggestions": [
           "地球星空.jpg"
         ],
@@ -154468,7 +154468,7 @@
           "二次元",
           "人物"
         ],
-        "description": "图片展示了一个二次元的动漫人物，背景为蓝色调。",
+        "description": "画面中有一个二次元的动漫人物，背景为蓝色调。",
         "filenameSuggestions": [
           "二次元人物.jpg"
         ],
@@ -154507,7 +154507,7 @@
           "运动装",
           "全身构图"
         ],
-        "description": "图片展示了一位穿着白色背心和蓝色短裤的女性，她戴着耳机，背景是一辆自行车。",
+        "description": "图片中是一位穿着白色背心和蓝色短裤的女性，她戴着耳机，背景是户外环境。",
         "filenameSuggestions": [
           "长发 运动装 全身构图.jpg"
         ],
@@ -154582,15 +154582,14 @@
         "third": "火影忍者",
         "keywords": [
           "动漫",
-          "火影忍者",
-          "全身构图",
-          "黑白"
+          "黑白",
+          "全身构图"
         ],
-        "description": "图片展示了一个身穿黑色服装的角色，背景为黑暗，前方有一把剑。",
+        "description": "图中有一个穿着黑色衣服的人，背景是黑色的。",
         "filenameSuggestions": [
-          "火影忍者 全身构图 黑白.jpg"
+          "火影忍者 黑白.jpg"
         ],
-        "displayTitle": "火影忍者 全身构图 黑白",
+        "displayTitle": "火影忍者 黑白",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/火影忍者/77626b01f3a0b4145663cbf6cbc4ff72.jpg",
@@ -154739,15 +154738,15 @@
         "secondary": "动漫",
         "third": "二次元",
         "keywords": [
-          "长发",
+          "黄发",
           "动漫",
-          "二次元"
+          "少年"
         ],
-        "description": "图中有一个金发少年，背景是天空。",
+        "description": "图中有一个黄发少年，背景是天空。",
         "filenameSuggestions": [
-          "金发少年.jpg"
+          "黄发少年.jpg"
         ],
-        "displayTitle": "金发少年",
+        "displayTitle": "黄发少年",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/二次元/77626b01fb9c1c9100d34f4b09e913a8.jpg",
@@ -154782,7 +154781,7 @@
           "连衣裙",
           "半身"
         ],
-        "description": "图片中有一位穿着红色连衣裙的女性，她站在白色柱子旁，手持一把红色的伞。",
+        "description": "图中有一个穿着红色连衣裙的女性，她站在白色柱子旁，手持一把红色的伞。",
         "filenameSuggestions": [
           "红色连衣裙半身.jpg"
         ],
@@ -154817,17 +154816,16 @@
         "secondary": "人像",
         "third": "半身",
         "keywords": [
-          "长发",
-          "半身",
+          "印花",
+          "吊带",
           "牛仔裤",
-          "印花"
+          "半身"
         ],
-        "description": "图片展示了一位穿着黄色印花抹胸上衣和蓝色印花牛仔裤的女性，背景中有书法作品。",
+        "description": "图片展示了一位穿着黄色印花吊带上衣和蓝色印花牛仔裤的女性，背景为室内。",
         "filenameSuggestions": [
-          "花色上衣牛仔裤半身1.jpg",
-          "花色上衣牛仔裤半身2.jpg"
+          "印花吊带牛仔裤.jpg"
         ],
-        "displayTitle": "花色上衣牛仔裤半身",
+        "displayTitle": "印花吊带牛仔裤",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/半身/77626b011d1c82222d36896f8f196588.jpg",
@@ -154859,14 +154857,15 @@
         "third": "蜘蛛侠",
         "keywords": [
           "蜘蛛侠",
-          "全身构图",
-          "城市背景"
+          "超级英雄",
+          "城市景观",
+          "高楼大厦"
         ],
         "description": "图片展示了一个穿着红色服装的角色在城市高楼间飞翔的场景。",
         "filenameSuggestions": [
-          "蜘蛛侠全身构图.jpg"
+          "蜘蛛侠.jpg"
         ],
-        "displayTitle": "蜘蛛侠全身构图",
+        "displayTitle": "蜘蛛侠",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/蜘蛛侠/77626b011e5da2e8954149305a5c1aa3.jpg",
@@ -154901,7 +154900,7 @@
           "古装",
           "半身"
         ],
-        "description": "图片展示了一位穿着古装的女性，她有着长头发，手持一把剑。",
+        "description": "图中是一位穿着古装的女性，她有着长头发，站在一个古代风格的背景前。",
         "filenameSuggestions": [
           "古装长发半身.jpg"
         ],
@@ -154936,16 +154935,15 @@
         "secondary": "动漫",
         "third": "火影忍者",
         "keywords": [
-          "长发",
-          "黑色",
-          "长袍",
+          "动漫",
+          "黑白",
           "全身构图"
         ],
-        "description": "图片展示了一个身穿黑色长袍的人物，背景为黑色。",
+        "description": "图中有一个身穿黑色长袍的人物坐在椅子上，背景为黑色。",
         "filenameSuggestions": [
-          "忍者 黑色长袍 全身构图.jpg"
+          "火影忍者 全身构图 黑白.jpg"
         ],
-        "displayTitle": "忍者 黑色长袍 全身构图",
+        "displayTitle": "火影忍者 全身构图 黑白",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/火影忍者/77626b012f48552477a55aa671d64b53.jpg",
@@ -154976,20 +154974,18 @@
         "secondary": "动漫",
         "third": "动漫",
         "keywords": [
-          "短发",
-          "绿眼",
-          "白衣",
-          "帽子",
           "动漫",
-          "女孩"
+          "侧颜",
+          "连衣裙",
+          "短发"
         ],
-        "description": "图片展示了一位穿着白色连衣裙和戴着白色帽子的动漫风格的女孩，她有着紫色的短发和绿色的眼睛，手中拿着一束黄色的花。",
+        "description": "一位穿着白色连衣裙、戴着白色帽子的动漫女性角色，手持黄色花朵。",
         "filenameSuggestions": [
-          "短发绿眼白衣帽动漫女孩.jpg"
+          "动漫人物侧颜.jpg"
         ],
-        "displayTitle": "短发绿眼白衣帽动漫女孩",
+        "displayTitle": "动漫人物侧颜",
         "confidence": 0.9,
-        "reasoning": "R2",
+        "reasoning": "R1",
         "path": "wallpaper/mobile/动漫/动漫/77626b012fcefd5753a9e51301122659.jpg",
         "aiFilename": "77626b012fcefd5753a9e51301122659.jpg"
       }
@@ -155019,10 +155015,10 @@
         "third": "猫咪",
         "keywords": [
           "猫咪",
-          "花朵",
-          "树枝"
+          "树枝",
+          "花朵"
         ],
-        "description": "一只戴着黄色项圈的白色猫咪趴在开满粉色花朵的树枝上。",
+        "description": "一只白色和灰色相间的猫咪趴在树枝上，周围是盛开的粉色花朵。",
         "filenameSuggestions": [
           "树上的猫咪.jpg"
         ],
@@ -155059,16 +155055,15 @@
         "keywords": [
           "长发",
           "动漫",
-          "二次元",
-          "全身构图"
+          "女孩"
         ],
-        "description": "图片展示了一位穿着白色上衣和红色领带的动漫风格的女孩，背景为粉色。",
+        "description": "图片中有一个穿着白色上衣和红色领带的动漫风格的女孩，背景为粉色。",
         "filenameSuggestions": [
-          "粉色长发动漫女孩.jpg"
+          "长发动漫女孩.jpg"
         ],
-        "displayTitle": "粉色长发动漫女孩",
+        "displayTitle": "长发动漫女孩",
         "confidence": 0.9,
-        "reasoning": "R2 动漫与插画: 图片中的女孩具有典型的动漫风格，符合动漫分类。",
+        "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/二次元/77626b016fb6d8181bbbbe351e70377e.jpg",
         "aiFilename": "77626b016fb6d8181bbbbe351e70377e.jpg"
       }
@@ -155097,18 +155092,17 @@
         "secondary": "动漫",
         "third": "火影忍者",
         "keywords": [
-          "长发",
-          "背影",
           "动漫",
-          "红眼"
+          "火影忍者",
+          "螺旋眼瞳"
         ],
-        "description": "图中有一个身穿黑色衣服的人，头发是黑色的，眼睛是红色的螺旋状。",
+        "description": "图中展示了一个动漫人物，他穿着一件带有云纹图案的衣服，头发是黑色的，眼睛呈现出一个红色的螺旋形状。",
         "filenameSuggestions": [
-          "螺旋眼瞳红眼者.jpg"
+          "螺旋眼瞳动漫人物.jpg"
         ],
-        "displayTitle": "螺旋眼瞳红眼者",
+        "displayTitle": "螺旋眼瞳动漫人物",
         "confidence": 0.9,
-        "reasoning": "R2 动漫与插画：根据人物的造型和背景的风格，可以判断这是一幅动漫风格的插图，属于《火影忍者》中的角色。",
+        "reasoning": "R2 动漫与插画: 图中的角色具有典型的动漫风格，特别是其独特的红色螺旋眼瞳，这是《火影忍者》中的一个著名角色所拥有的特征。",
         "path": "wallpaper/mobile/动漫/火影忍者/77626b017be561b2781fb552f9a6ed0f.jpg",
         "aiFilename": "77626b017be561b2781fb552f9a6ed0f.jpg"
       }
@@ -155138,15 +155132,15 @@
         "third": "人像",
         "keywords": [
           "长发",
-          "背影",
-          "动漫",
-          "夕阳"
+          "侧颜",
+          "自然光",
+          "暖色调"
         ],
-        "description": "图片中有一个穿着黑色上衣和灰色短裤的女孩站在摩托车旁边，背景是夕阳下的天空。",
+        "description": "一位长发女性侧脸，穿着T恤和短裤，站在摩托车旁，背景是夕阳。",
         "filenameSuggestions": [
-          "长发女孩.jpg"
+          "长发少女.jpg"
         ],
-        "displayTitle": "长发女孩",
+        "displayTitle": "长发少女",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/动漫/人像/77626b017d2468ac040515080ffda21d.jpg",
@@ -155181,15 +155175,15 @@
           "唐僧",
           "孙悟空",
           "猪八戒",
-          "沙和尚"
+          "沙僧"
         ],
-        "description": "图片中有四个穿着西游记角色的衣服的人，分别是唐僧、孙悟空、猪八戒和沙和尚。",
+        "description": "图片中有四个穿着《西游记》中角色的服装的人。",
         "filenameSuggestions": [
           "西游记人物.jpg"
         ],
         "displayTitle": "西游记人物",
         "confidence": 0.9,
-        "reasoning": "R2 动漫与插画: 图片中的角色是西游记的经典人物，属于动漫风格。",
+        "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/西游记/77626b018b4dec023f26654795aef9f7.jpg",
         "aiFilename": "77626b018b4dec023f26654795aef9f7.jpg"
       }
@@ -155219,11 +155213,12 @@
         "third": "二次元",
         "keywords": [
           "长发",
-          "全身构图",
-          "室内",
-          "动漫"
+          "动漫",
+          "人物",
+          "超市",
+          "购物"
         ],
-        "description": "图片展示了一个长发的动漫人物在超市货架前弯腰拿东西的场景。",
+        "description": "图片展示了一个长发的动漫人物在超市货架前挑选商品的场景。",
         "filenameSuggestions": [
           "长发人物超市购物.jpg"
         ],
@@ -155303,7 +155298,7 @@
           "夜景",
           "暖色调"
         ],
-        "description": "一位穿着黑色外套和蓝色长裙的女性坐在椅子上，手持一本书，旁边有一盏台灯。",
+        "description": "一位穿着黑色外套和蓝色裙子的女性坐在椅子上，手持一本书，旁边有一盏台灯。",
         "filenameSuggestions": [
           "阅读时光.jpg"
         ],
@@ -155340,11 +155335,10 @@
         "keywords": [
           "长发",
           "蓝眼",
-          "学生装",
           "半身",
-          "特写"
+          "动漫"
         ],
-        "description": "一位穿着校服的长发蓝眼女生，手持手机。",
+        "description": "一位长发蓝眼的女性动漫角色，穿着蓝色领结和深色外套。",
         "filenameSuggestions": [
           "长发蓝眼女生.jpg"
         ],
@@ -155383,7 +155377,7 @@
           "连衣裙",
           "背影"
         ],
-        "description": "一位穿着白色连衣裙的女性背影，头发编成辫子并扎着蝴蝶结。",
+        "description": "图片展示了一位穿着白色连衣裙的女性背影，她坐在地上，头发编成辫子并扎着蝴蝶结。",
         "filenameSuggestions": [
           "长发 白色连衣裙 背影.jpg"
         ],
@@ -155421,7 +155415,7 @@
           "长发",
           "特写"
         ],
-        "description": "图片展示了一位女性的特写，她有着棕色的长发。",
+        "description": "图片中展示了一位女性的特写，她有长头发。",
         "filenameSuggestions": [
           "长发特写.jpg"
         ],
@@ -155458,14 +155452,13 @@
         "keywords": [
           "现代建筑",
           "夜晚",
-          "灯光",
           "文字"
         ],
-        "description": "图片展示了一座现代化的建筑在夜晚的场景，建筑物外墙是玻璃材质，反射着周围的灯光。地面是由方形砖块铺成的步行道。",
+        "description": "图片展示了一座现代化的建筑物在夜晚的场景，建筑物外墙是玻璃材质，反射着周围的灯光，地面铺有方形的瓷砖。",
         "filenameSuggestions": [
-          "modern-building.jpg"
+          "现代建筑文字.jpg"
         ],
-        "displayTitle": "现代建筑",
+        "displayTitle": "现代建筑文字",
         "confidence": 0.9,
         "reasoning": "R3",
         "path": "wallpaper/mobile/通用/文字/77626b0154dea379dedeaf25d2878cec.jpg",
@@ -155496,15 +155489,15 @@
         "secondary": "动漫",
         "third": "动漫",
         "keywords": [
-          "动漫",
           "黑白",
-          "少女"
+          "动漫",
+          "女孩"
         ],
-        "description": "这是一幅黑白动漫风格的图片，描绘了一位穿着短裙的少女。",
+        "description": "这是一幅黑白动漫风格的图片，描绘了一个穿着短裙的女孩。",
         "filenameSuggestions": [
-          "黑白动漫少女.jpg"
+          "黑白动漫女孩.jpg"
         ],
-        "displayTitle": "黑白动漫少女",
+        "displayTitle": "黑白动漫女孩",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/动漫/77626b0181e671c00ff57c4860342789.jpg",
@@ -155578,13 +155571,13 @@
           "马尾",
           "动漫"
         ],
-        "description": "图中有一个金发女性坐在沙发上，穿着深蓝色上衣和浅色短裤。",
+        "description": "图中有一个穿着深蓝色上衣和浅灰色短裤的长发女孩，戴着红色发饰，坐在沙发上，手里拿着一本书。",
         "filenameSuggestions": [
           "美少女战士.jpg"
         ],
         "displayTitle": "美少女战士",
         "confidence": 0.9,
-        "reasoning": "R2 动漫与插画: 图中的女性是《美少女战士》的角色，属于动漫风格。",
+        "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/美少女战士/77626b0190dd276146c04a301a663cfa.jpg",
         "aiFilename": "77626b0190dd276146c04a301a663cfa.jpg"
       }
@@ -155614,10 +155607,11 @@
         "third": "花卉",
         "keywords": [
           "自然",
-          "花卉",
-          "春天"
+          "花朵",
+          "树枝",
+          "天空"
         ],
-        "description": "图片展示了一棵开满白色花朵的樱花树，背景是蓝天。",
+        "description": "图片展示了一棵开满白色樱花的树的枝干部分，背景是蓝色的天空。",
         "filenameSuggestions": [
           "樱花树.jpg"
         ],
@@ -155653,14 +155647,14 @@
         "third": "人像",
         "keywords": [
           "长发",
-          "紫发",
-          "人像"
+          "动漫",
+          "特写"
         ],
-        "description": "图片展示了一位女性角色的上半身，她有着蓝色的长发，穿着白色的背心。",
+        "description": "图中有一个穿着白色背心的蓝发动漫女孩，背景为黑色。",
         "filenameSuggestions": [
-          "长发紫发人像.jpg"
+          "蓝色长发动漫女孩.jpg"
         ],
-        "displayTitle": "长发紫发人像",
+        "displayTitle": "蓝色长发动漫女孩",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/动漫/人像/77626b01135a1d6eade97f259080cbbe.jpg",
@@ -155692,14 +155686,15 @@
         "third": "动漫",
         "keywords": [
           "长发",
-          "动漫",
+          "灰上衣",
+          "短裤",
           "全身构图"
         ],
-        "description": "图中展示了一位长发女孩的全身插画，她穿着灰色上衣和黑色短裤，脚穿黑色靴子。",
+        "description": "图中是一位穿着灰色上衣和黑色短裤的女性插画，头发为黑色长卷发。",
         "filenameSuggestions": [
-          "长发女孩.jpg"
+          "长发灰上衣短裤.jpg"
         ],
-        "displayTitle": "长发女孩",
+        "displayTitle": "长发灰上衣短裤",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/插画/动漫/77626b01555ba5501d1025ef59211a3e.jpg",
@@ -155730,8 +155725,8 @@
         "secondary": "萌宠",
         "third": "猫咪",
         "keywords": [
-          "黑白",
-          "猫咪"
+          "猫咪",
+          "黑白"
         ],
         "description": "一只黑白相间的猫咪趴在米色地毯上。",
         "filenameSuggestions": [
@@ -155770,16 +155765,15 @@
         "keywords": [
           "长发",
           "背影",
-          "花卉",
-          "自然光"
+          "花卉"
         ],
-        "description": "图片中有两个人在花丛前的背影，其中一个人穿着白色上衣和裤子，另一个人穿着蓝色上衣和短裤。",
+        "description": "两个女孩在花丛前背影，穿着浅色衣服。",
         "filenameSuggestions": [
-          "花卉背景下的背影.jpg"
+          "花朵背景.jpg"
         ],
-        "displayTitle": "花卉背景下的背影",
+        "displayTitle": "花朵背景",
         "confidence": 0.9,
-        "reasoning": "R1",
+        "reasoning": "R3",
         "path": "wallpaper/mobile/风景/花卉/77626b011992dc60b0dc2d933440016b.jpg",
         "aiFilename": "77626b011992dc60b0dc2d933440016b.jpg"
       }
@@ -155811,7 +155805,7 @@
           "长发",
           "背影"
         ],
-        "description": "一位长发女性背影，穿着浅色针织开衫，站在海边，背景是夕阳下的城市天际线。",
+        "description": "图片展示了一位长发女性背影，她穿着一件灰色的毛衣，站在海边，背景是夕阳下的城市天际线。",
         "filenameSuggestions": [
           "长发背影.jpg"
         ],
@@ -155849,7 +155843,7 @@
           "手部",
           "特写"
         ],
-        "description": "一只手的手指特写，指甲上有米色底色和黑色圆点图案。",
+        "description": "图片展示了一只女性的手部特写，手指修长，指甲涂有淡黄色带有黑色波点的指甲油。",
         "filenameSuggestions": [
           "手部特写.jpg"
         ],
@@ -155888,7 +155882,7 @@
           "吊带连衣裙",
           "半身"
         ],
-        "description": "图片展示了一位穿着粉色吊带裙的女性，背景为灰色。",
+        "description": "图片中是一位穿着粉色吊带裙的女性，她有一头黑色长发。",
         "filenameSuggestions": [
           "粉色吊带裙半身.jpg"
         ],
@@ -155964,13 +155958,13 @@
         "keywords": [
           "长发",
           "半身",
-          "通用"
+          "商务装"
         ],
-        "description": "图片中是一位穿着黑色西装的女性，她正在打电话。",
+        "description": "图片展示了一位穿着黑色商务套装的女性，她正在打电话。",
         "filenameSuggestions": [
-          "黑色西装半身.jpg"
+          "商务女性半身.jpg"
         ],
-        "displayTitle": "黑色西装半身",
+        "displayTitle": "商务女性半身",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/半身/77626b01041913f0662d5d6e8c62a530.jpg",
@@ -156002,14 +155996,15 @@
         "third": "全身构图",
         "keywords": [
           "长发",
-          "连衣裙",
+          "黑色毛衣",
+          "及膝袜",
           "全身构图"
         ],
-        "description": "图片中展示了一位穿着黑色连衣裙的女性，她坐在树枝上，背景是树木。",
+        "description": "图片展示了一位穿着黑色毛衣和及膝袜的女性，坐在树枝上，背景是树木。",
         "filenameSuggestions": [
-          "长发 黑色连衣裙 全身构图.jpg"
+          "长发 黑色毛衣 及膝袜 全身构图.jpg"
         ],
-        "displayTitle": "长发 黑色连衣裙 全身构图",
+        "displayTitle": "长发 黑色毛衣 及膝袜 全身构图",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/全身构图/77626b01980124ebd17f92e6a3c9f6ad.jpg",
@@ -156041,14 +156036,15 @@
         "third": "半身",
         "keywords": [
           "长发",
-          "半身",
-          "美食"
+          "白色上衣",
+          "棕色外套",
+          "半身"
         ],
-        "description": "图片中有一个女生的半身像，她穿着白色内搭和棕色外套，双手拿着叉子和刀子，面前有一盘甜点。",
+        "description": "图片中展示了一位穿着白色上衣和棕色外套的女性，她坐在桌子前，面前有一盘面包。",
         "filenameSuggestions": [
-          "女生半身美食.jpg"
+          "长发 白色上衣 棕色外套 半身.jpg"
         ],
-        "displayTitle": "女生半身美食",
+        "displayTitle": "长发 白色上衣 棕色外套 半身",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/半身/77626b01a897031b7430ae90994e9765.jpg",
@@ -156080,12 +156076,11 @@
         "third": "背影",
         "keywords": [
           "长发",
-          "背影",
-          "全身构图"
+          "背影"
         ],
-        "description": "图中有一个穿着粉色上衣和白色裤子的人站在扶梯上，头发是黑色的，披散在背后。",
+        "description": "图中是一位穿着白色裤子的女性背影，她有着长头发。",
         "filenameSuggestions": [
-          "长发 白色裤子.jpg"
+          "长发 白色裤子 背影.jpg"
         ],
         "displayTitle": "长发 白色裤子",
         "confidence": 0.9,
@@ -156124,9 +156119,9 @@
           "动漫",
           "全身构图"
         ],
-        "description": "图片展示了两个动漫风格的角色的全身构图。",
+        "description": "背景为城市天际线，两个动漫风格的人物，一个手持枪支。",
         "filenameSuggestions": [
-          "grand-theft-auto.jpg"
+          "Grand Theft Auto.jpg"
         ],
         "displayTitle": "Grand Theft Auto",
         "confidence": 0.9,
@@ -156161,9 +156156,9 @@
         "keywords": [
           "汽车",
           "街道",
-          "建筑"
+          "商店"
         ],
-        "description": "一辆黄色的保时捷跑车停在街道上，背景是建筑物和路灯。",
+        "description": "一辆黄色的保时捷跑车停在街道上，背景是商店和建筑物。",
         "filenameSuggestions": [
           "黄色保时捷.jpg"
         ],
@@ -156202,7 +156197,7 @@
           "飞鸟",
           "海洋"
         ],
-        "description": "图片展示了一个日落时分的海洋景象，太阳在地平线上方，天空呈现出橙色到蓝色的渐变，许多飞鸟在空中飞翔。",
+        "description": "图片展示了一个美丽的日落景象，太阳在海平面上方落下，天空呈现出橙色到蓝色的渐变。许多鸟儿在天空中飞翔，它们的翅膀展开，形成了一幅生动的画面。",
         "filenameSuggestions": [
           "日落飞鸟.jpg"
         ],
@@ -156280,11 +156275,11 @@
           "吊带连衣裙",
           "半身"
         ],
-        "description": "图片中展示了一位穿着白色吊带连衣裙的女性，她有着长头发，编成辫子垂在肩上。",
+        "description": "图片中展示了一位穿着白色吊带连衣裙的女性，她有着长头发，背景是悉尼歌剧院。",
         "filenameSuggestions": [
-          "长发 吊带连衣裙 半身.jpg"
+          "长发 白色连衣裙 吊带 半身.jpg"
         ],
-        "displayTitle": "长发 吊带连衣裙 半身",
+        "displayTitle": "长发 白色连衣裙 吊带 半身",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/半身/77626b0118f8cb3e3d8bd0327af025ee.jpg",
@@ -156316,10 +156311,10 @@
         "third": "特写",
         "keywords": [
           "长发",
-          "眼镜",
-          "衬衫"
+          "衬衫",
+          "特写"
         ],
-        "description": "图片中是一位戴着眼镜的女性，穿着蓝色衬衫。",
+        "description": "图片中是一位穿着蓝色衬衫的女性，戴着圆形金属框眼镜，头发扎起。",
         "filenameSuggestions": [
           "眼镜女生.jpg"
         ],
@@ -156357,7 +156352,7 @@
           "长发",
           "侧颜"
         ],
-        "description": "黑色长发，侧脸视角。",
+        "description": "黑色长发，侧脸，白色上衣。",
         "filenameSuggestions": [
           "长发侧颜.jpg"
         ],
@@ -156433,14 +156428,13 @@
         "third": "奥特曼",
         "keywords": [
           "奥特曼",
-          "战斗",
-          "场景"
+          "战斗"
         ],
         "description": "图片展示了一个奥特曼在战斗的场景。",
         "filenameSuggestions": [
-          "奥特曼战斗场景.jpg"
+          "奥特曼战斗.jpg"
         ],
-        "displayTitle": "奥特曼战斗场景",
+        "displayTitle": "奥特曼战斗",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/奥特曼/77626b0154064e2a6f86bb0940077e13.jpg",
@@ -156475,7 +156469,7 @@
           "上衣",
           "灰色"
         ],
-        "description": "图片展示了一位穿着灰色长袖上衣的女性半身像。",
+        "description": "图片展示了一位穿着灰色长袖上衣的女性，背景为室内。",
         "filenameSuggestions": [
           "灰色上衣半身.jpg"
         ],
@@ -156589,10 +156583,10 @@
         "third": "森林",
         "keywords": [
           "森林",
-          "绿色",
-          "自然"
+          "自然",
+          "绿色"
         ],
-        "description": "一片绿色的森林，树木茂密。",
+        "description": "一片茂密的绿色植被覆盖的森林。",
         "filenameSuggestions": [
           "绿色森林.jpg"
         ],
@@ -156666,11 +156660,11 @@
         "third": "全身构图",
         "keywords": [
           "长发",
-          "上衣",
-          "短裤",
+          "白色上衣",
+          "深色短裤",
           "全身构图"
         ],
-        "description": "图片中是一位穿着白色长袖上衣和深色短裤的女性，她有着长发。",
+        "description": "图片中是一位穿着白色长袖上衣和深色短裤的女性，头发为长发。",
         "filenameSuggestions": [
           "白色上衣深色短裤长发女性全身.jpg"
         ],
@@ -156706,14 +156700,13 @@
         "third": "背影",
         "keywords": [
           "长发",
-          "背影",
-          "车内"
+          "背影"
         ],
-        "description": "图片展示了一位长发女性坐在车内，背景为车外景色。",
+        "description": "一位长发女性坐在车内，手持星巴克咖啡杯。",
         "filenameSuggestions": [
-          "车内背影.jpg"
+          "长发背影.jpg"
         ],
-        "displayTitle": "车内背影",
+        "displayTitle": "长发背影",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/背影/77626b01afaee53c99fdb352d5531a7f.jpg",
@@ -156747,11 +156740,11 @@
           "连衣裙",
           "全身构图"
         ],
-        "description": "图片展示了一位穿着黑色连衣裙的女性，背景为深色。",
+        "description": "图片展示了一位穿着黑色连衣裙的女性全身形象。",
         "filenameSuggestions": [
-          "黑色连衣裙全身.jpg"
+          "黑色连衣裙女性全身.jpg"
         ],
-        "displayTitle": "黑色连衣裙全身",
+        "displayTitle": "黑色连衣裙女性全身",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/全身构图/77626b01b0ad0d79580daadc36426884.jpg",
@@ -156783,15 +156776,15 @@
         "third": "人像",
         "keywords": [
           "长发",
-          "背影",
-          "白衣",
-          "黑裙"
+          "白色上衣",
+          "黑色裙子",
+          "全身构图"
         ],
-        "description": "图中是一位穿着白色上衣和黑色裙子的女性背影。",
+        "description": "图中有一个穿着白色上衣和黑色裙子的女性动漫人物，她有着黑色的长发，坐在地上，背景是白色的。",
         "filenameSuggestions": [
-          "长发白衣黑裙背影.jpg"
+          "长发 白色上衣 黑色裙子 全身构图.jpg"
         ],
-        "displayTitle": "长发白衣黑裙背影",
+        "displayTitle": "长发 白色上衣 黑色裙子 全身构图",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/动漫/人像/77626b01b84da219033a6e4d0dc2ce8d.jpg",
@@ -156826,7 +156819,7 @@
           "白墙",
           "瓦房"
         ],
-        "description": "一棵古老的树矗立在几座白墙黑瓦的传统房屋之间。",
+        "description": "一棵古老的树生长在白色的墙壁旁，背景是山峦和天空。",
         "filenameSuggestions": [
           "古树白墙瓦房.jpg"
         ],
@@ -156902,13 +156895,13 @@
         "keywords": [
           "长发",
           "古装",
-          "侧颜"
+          "全身构图"
         ],
-        "description": "图中是一位身穿古装的女性，她有着长头发，背景为蓝色。",
+        "description": "身穿白色古装的人物，手持油纸伞。",
         "filenameSuggestions": [
-          "古装长发女性.jpg"
+          "古装人物.jpg"
         ],
-        "displayTitle": "古装长发女性",
+        "displayTitle": "古装人物",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/插画/古装/77626b01ca18eaa06e908dcd923b79a5.jpg",
@@ -156940,9 +156933,10 @@
         "third": "湖泊",
         "keywords": [
           "雪山",
-          "湖泊"
+          "湖泊",
+          "公路"
         ],
-        "description": "图片展示了一条通往雪山湖泊的道路。",
+        "description": "图片展示了一条通往雪山湖泊的公路。",
         "filenameSuggestions": [
           "雪山湖泊.jpg"
         ],
@@ -156982,7 +156976,7 @@
           "半身",
           "室内"
         ],
-        "description": "一位长发少女坐在沙发上，旁边有一只黑白色的猫。",
+        "description": "一位长发女孩坐在沙发上，旁边有一只黑色的猫。",
         "filenameSuggestions": [
           "长发少女与猫.jpg"
         ],
@@ -157019,7 +157013,7 @@
         "keywords": [
           "文字"
         ],
-        "description": "图片背景为白色，黑色字体写着英文“people come and go, that's life.”",
+        "description": "图片背景为白色，上面有一段黑色文字。",
         "filenameSuggestions": [
           "文字.jpg"
         ],
@@ -157093,8 +157087,8 @@
         "secondary": "通用",
         "third": "文字",
         "keywords": [
-          "文字",
-          "收据"
+          "通用",
+          "文字"
         ],
         "description": "一张包含动机、耐心、专注、练习和坚持百分比的收据。",
         "filenameSuggestions": [
@@ -157133,9 +157127,10 @@
         "keywords": [
           "长发",
           "连衣裙",
-          "全身构图"
+          "全身构图",
+          "公主"
         ],
-        "description": "一位穿着粉色连衣裙的长发女孩坐在一朵巨大的花上。",
+        "description": "一位穿着粉色连衣裙的长发女性坐在一朵巨大的花上。",
         "filenameSuggestions": [
           "粉色长发公主.jpg"
         ],
@@ -157170,15 +157165,15 @@
         "secondary": "通用",
         "third": "通用",
         "keywords": [
-          "经典汽车",
           "复古",
+          "汽车",
           "街道"
         ],
-        "description": "一辆红色的经典汽车停在街道上，背景是建筑物。",
+        "description": "一辆红色的复古汽车停在街道上，背景是建筑物。",
         "filenameSuggestions": [
-          "红色经典汽车.jpg"
+          "红色复古汽车.jpg"
         ],
-        "displayTitle": "红色经典汽车",
+        "displayTitle": "红色复古汽车",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/通用/通用/77626b01efdb3af23f48889ad79f723d.jpg",
@@ -157209,10 +157204,10 @@
         "secondary": "通用",
         "third": "文字",
         "keywords": [
-          "通用",
-          "文字"
+          "文字",
+          "书法"
         ],
-        "description": "背景为浅色纸张，红色手写中文书法文本。",
+        "description": "图片展示了一段红色手写的中文文字，背景为浅色。",
         "filenameSuggestions": [
           "道经第一章.jpg"
         ],
@@ -157248,14 +157243,13 @@
         "third": "侧颜",
         "keywords": [
           "长发",
-          "连衣裙",
           "侧颜"
         ],
-        "description": "图片展示了一位穿着蓝色连衣裙的女性侧脸。",
+        "description": "一位长发女性侧脸照片。",
         "filenameSuggestions": [
-          "长发连衣裙侧颜.jpg"
+          "长发侧颜.jpg"
         ],
-        "displayTitle": "长发连衣裙侧颜",
+        "displayTitle": "长发侧颜",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/侧颜/77626b01fa4661e9e2309c0521d8c981.jpg",
@@ -157290,7 +157284,7 @@
           "紫眼",
           "特写"
         ],
-        "description": "图片展示了一位女性角色的特写，她有着长头发和紫色的眼睛。",
+        "description": "图片展示了一位长发女性角色的特写，眼睛为紫色。",
         "filenameSuggestions": [
           "长发紫眼.jpg"
         ],
@@ -157326,7 +157320,7 @@
         "third": "侧颜",
         "keywords": [
           "长发",
-          "针织衫",
+          "黑色毛衣",
           "侧颜"
         ],
         "description": "一位穿着黑色毛衣的女性侧脸照片。",
@@ -157364,17 +157358,17 @@
         "secondary": "插画",
         "third": "创意",
         "keywords": [
-          "老人",
-          "书籍",
-          "阅读"
+          "老年女性",
+          "阅读",
+          "创意"
         ],
-        "description": "一位戴着眼镜的老人坐在蓝色冰柜内阅读书籍。",
+        "description": "一位老年女性坐在蓝色冰柜内阅读书籍。",
         "filenameSuggestions": [
-          "老人读书.jpg"
+          "老年女性阅读.jpg"
         ],
-        "displayTitle": "老人读书",
+        "displayTitle": "老年女性阅读",
         "confidence": 0.9,
-        "reasoning": "R1",
+        "reasoning": "R2",
         "path": "wallpaper/mobile/插画/创意/77626b010c133c42825883ae85324c2d.jpg",
         "aiFilename": "77626b010c133c42825883ae85324c2d.jpg"
       }
@@ -157404,15 +157398,14 @@
         "third": "侧颜",
         "keywords": [
           "长发",
-          "黑色",
-          "外套",
+          "黑色外套",
           "侧颜"
         ],
-        "description": "图片展示了一位穿着黑色外套的女性侧面。",
+        "description": "图片中是一位穿着黑色外套的女性，她有着长头发，呈现出侧脸的姿态。",
         "filenameSuggestions": [
-          "长发 黑色 外套 侧颜.jpg"
+          "长发 黑色外套 侧颜.jpg"
         ],
-        "displayTitle": "长发 黑色 外套 侧颜",
+        "displayTitle": "长发 黑色外套 侧颜",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/侧颜/77626b011b279071b3ef1e6b84fb2ee8.jpg",
@@ -157445,14 +157438,13 @@
         "keywords": [
           "半身",
           "连衣裙",
-          "蕾丝",
-          "银色"
+          "侧颜"
         ],
-        "description": "图片展示了一位穿着银色连衣裙并带有黑色蕾丝装饰的女性半身。",
+        "description": "图片展示了一位穿着银色连衣裙的女性，裙子上有黑色蕾丝装饰，女性头发扎起，侧脸看向镜头。",
         "filenameSuggestions": [
-          "银色连衣裙黑色蕾丝半身.jpg"
+          "银色连衣裙半身.jpg"
         ],
-        "displayTitle": "银色连衣裙黑色蕾丝半身",
+        "displayTitle": "银色连衣裙半身",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/半身/77626b012d5b480e944b4549e6caa101.jpg",
@@ -157523,10 +157515,9 @@
         "secondary": "风景",
         "third": "森林",
         "keywords": [
-          "自然景观",
           "森林",
           "云雾",
-          "宁静"
+          "自然景观"
         ],
         "description": "图片展示了一片被云雾环绕的森林，树木茂密，云雾缭绕。",
         "filenameSuggestions": [
@@ -157602,9 +157593,11 @@
         "secondary": "风景",
         "third": "雪山",
         "keywords": [
-          "雪山"
+          "雪山",
+          "星空",
+          "日出"
         ],
-        "description": "图片展示了一座被白雪覆盖的山脉，天空中有星星，山脉上部分区域有阳光照射。",
+        "description": "图片展示了一座被白雪覆盖的山峰，山峰在晨曦的光辉下显得格外壮观，天空中有星星闪烁。",
         "filenameSuggestions": [
           "雪山.jpg"
         ],
@@ -157641,7 +157634,8 @@
         "keywords": [
           "水果",
           "切片",
-          "橙色"
+          "橙色",
+          "圆形"
         ],
         "description": "图片展示了许多切开的橙子的横截面。",
         "filenameSuggestions": [
@@ -157680,7 +157674,8 @@
         "keywords": [
           "日落",
           "树叶",
-          "自然光"
+          "自然光",
+          "暖色调"
         ],
         "description": "图片展示了一片树叶在日落时的景象，背景是橙色的天空。",
         "filenameSuggestions": [
@@ -157835,13 +157830,14 @@
         "keywords": [
           "长发",
           "半身",
-          "休闲装"
+          "牛仔",
+          "白色背心"
         ],
         "description": "图片展示了一位穿着白色无袖上衣和蓝色牛仔裤的女性，背景为白色。",
         "filenameSuggestions": [
-          "白色背心牛仔裤半身.jpg"
+          "白色背心牛仔半身.jpg"
         ],
-        "displayTitle": "白色背心牛仔裤半身",
+        "displayTitle": "白色背心牛仔半身",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/半身/77626b0115c55395366b8c1385a3e8f5.jpg",
@@ -157872,15 +157868,15 @@
         "secondary": "风景",
         "third": "海滨",
         "keywords": [
-          "冷色调",
-          "海滨",
-          "海洋"
+          "风暴",
+          "海洋",
+          "海岸线"
         ],
-        "description": "图片展示了一扇打开的门，门外是波涛汹涌的大海。",
+        "description": "图片展示了一片波涛汹涌的海面，背景是灰蓝色的天空。",
         "filenameSuggestions": [
-          "海洋景色.jpg"
+          "海洋风暴.jpg"
         ],
-        "displayTitle": "海洋景色",
+        "displayTitle": "海洋风暴",
         "confidence": 0.9,
         "reasoning": "R3",
         "path": "wallpaper/mobile/风景/海滨/77626b0126ee7bd31d5d4b5bdb1c77ef.jpg",
@@ -157915,7 +157911,7 @@
           "上衣",
           "裙子"
         ],
-        "description": "图片中展示了一位穿着白色上衣和黄色裙子的女性，背景为深色。",
+        "description": "图片展示了一位穿着白色上衣和黄色裙子的女性，背景为深色。",
         "filenameSuggestions": [
           "白色上衣黄色裙子半身.jpg"
         ],
@@ -157950,14 +157946,14 @@
         "secondary": "人像",
         "third": "全身构图",
         "keywords": [
-          "卷发",
+          "冷色调",
           "全身构图"
         ],
-        "description": "图片展示了一位穿着灰色毛衣、灰色裤子、灰色鞋子的人坐在雪地上。",
+        "description": "图片展示了一位穿着灰色毛衣、牛仔裤和灰色运动鞋的女性坐在雪地上。",
         "filenameSuggestions": [
-          "灰色穿搭·卷发·全身构图.jpg"
+          "灰色毛衣牛仔裤全身构图.jpg"
         ],
-        "displayTitle": "灰色穿搭·卷发·全身构图",
+        "displayTitle": "灰色毛衣牛仔裤",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/全身构图/77626b0155ade78622b67f8c4363f90b.jpg",
@@ -157992,7 +157988,7 @@
           "连衣裙",
           "全身构图"
         ],
-        "description": "图片展示了一位穿着白色连衣裙的女性，她有着长头发。",
+        "description": "图片中是一位穿着白色连衣裙的女性，她有着长头发。",
         "filenameSuggestions": [
           "白色连衣裙长发女性.jpg"
         ],
@@ -158031,7 +158027,7 @@
           "宝马",
           "Mpower"
         ],
-        "description": "背景为蓝色、红色和黑色条纹，中间有白色文字“SAMSUNG”和“MPOWER”，下方有一个宝马标志。",
+        "description": "背景为蓝色、红色和黑色条纹，中间有三星和宝马Mpower标志。",
         "filenameSuggestions": [
           "三星宝马Mpower.jpg"
         ],
@@ -158067,10 +158063,10 @@
         "third": "森林",
         "keywords": [
           "秋林",
-          "树木",
-          "森林"
+          "森林",
+          "树木"
         ],
-        "description": "图片展示了一片秋天的森林，树叶呈现出黄色和绿色的混合色。",
+        "description": "一片秋天的森林，树叶呈现出黄色和绿色的混合色。",
         "filenameSuggestions": [
           "秋林.jpg"
         ],
@@ -158108,7 +158104,7 @@
           "蜘蛛侠",
           "全身构图"
         ],
-        "description": "图片展示了一个身穿红色和蓝色服装的角色，背景是蓝天白云和城市景观。",
+        "description": "图片中有一个穿着红色和蓝色服装的角色，背景是蓝天白云和城市景观。",
         "filenameSuggestions": [
           "蜘蛛侠全身构图.jpg"
         ],
@@ -158186,7 +158182,7 @@
           "长发",
           "侧颜"
         ],
-        "description": "一位长发女性侧脸照片。",
+        "description": "图片展示了一位长发女性侧脸，背景为白色。",
         "filenameSuggestions": [
           "长发侧颜.jpg"
         ],
@@ -158221,16 +158217,15 @@
         "secondary": "风景",
         "third": "湖泊",
         "keywords": [
-          "自然景观",
-          "湖泊",
-          "树木",
-          "山脉"
+          "自然风光",
+          "湖水",
+          "树木"
         ],
-        "description": "图片展示了一片蓝色的湖泊，湖边有一些绿色的树木，远处可以看到连绵的山脉。",
+        "description": "图片展示了一片宁静的湖水，湖边长满了绿色的树木。",
         "filenameSuggestions": [
-          "蓝色湖泊.jpg"
+          "湖边绿树.jpg"
         ],
-        "displayTitle": "蓝色湖泊",
+        "displayTitle": "湖边绿树",
         "confidence": 0.9,
         "reasoning": "R3",
         "path": "wallpaper/mobile/风景/湖泊/77626b01178f87b437b2d67f5726f304.jpg",
@@ -158302,13 +158297,13 @@
         "keywords": [
           "长发",
           "动漫",
-          "全身构图"
+          "二次元"
         ],
-        "description": "图片展示了一位穿着白色连衣裙和蓝色外套的动漫风格的女孩，她有着棕色的长发。",
+        "description": "图片中有一个穿着白色连衣裙和蓝色外套的长发动漫女孩。",
         "filenameSuggestions": [
-          "长发动漫女孩.jpg"
+          "长发动漫二次元.jpg"
         ],
-        "displayTitle": "长发动漫女孩",
+        "displayTitle": "长发动漫二次元",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/二次元/77626b01825eb47e2113a3b1bec606cd.jpg",
@@ -158343,7 +158338,7 @@
           "绿草地",
           "自然风光"
         ],
-        "description": "图片展示了一片广阔的绿色草地，天空晴朗湛蓝，几朵白云点缀其间。",
+        "description": "图片展示了一片广阔的绿色草地，背景是晴朗的蓝天和一些白云。",
         "filenameSuggestions": [
           "蓝天绿草地.jpg"
         ],
@@ -158379,14 +158374,15 @@
         "third": "雪山",
         "keywords": [
           "雪山",
+          "小屋",
           "草地",
-          "小屋"
+          "牛"
         ],
-        "description": "图片展示了一座位于绿色山坡上的木制小屋，周围是绿色的草地和几头奶牛，远处可以看到被阳光照耀的雪山。",
+        "description": "图片展示了一座位于绿色山坡上的木制小屋，背景是白雪覆盖的山峰。",
         "filenameSuggestions": [
-          "雪山草地小屋.jpg"
+          "雪山小屋.jpg"
         ],
-        "displayTitle": "雪山草地小屋",
+        "displayTitle": "雪山小屋",
         "confidence": 0.9,
         "reasoning": "R3",
         "path": "wallpaper/mobile/风景/雪山/77626b013228d10680b5f3c0194a838a.jpg",
@@ -158417,11 +158413,11 @@
         "secondary": "插画",
         "third": "创意",
         "keywords": [
-          "太空",
-          "星球",
-          "线条艺术"
+          "星际",
+          "地球",
+          "火星"
         ],
-        "description": "图片展示了地球和火星的插图，背景为黑色，带有金色和白色的线条。",
+        "description": "图片展示了地球和火星的插图，背景为黑色。",
         "filenameSuggestions": [
           "星际探索.jpg"
         ],
@@ -158537,7 +158533,7 @@
         "keywords": [
           "背影"
         ],
-        "description": "图中有一个穿着灰色背心和牛仔裤的人站在厨房里，双手举起比耶。",
+        "description": "图片展示了一个女性的背影，她穿着灰色的背心和牛仔裤，头发是金色的短发。",
         "filenameSuggestions": [
           "背影.jpg"
         ],
@@ -158576,7 +158572,7 @@
           "七龙珠",
           "人物"
         ],
-        "description": "图片展示了多个《七龙珠》中的角色，包括孙悟空、贝吉塔、孙悟饭等。",
+        "description": "图片展示了多个来自《七龙珠》的角色，包括孙悟空、贝吉塔、孙悟饭等。",
         "filenameSuggestions": [
           "七龙珠人物.jpg"
         ],
@@ -158615,11 +158611,11 @@
           "连衣裙",
           "全身构图"
         ],
-        "description": "图片展示了一位穿着白色连衣裙的长发女性，背景为黑色。",
+        "description": "图片中是一位穿着白色连衣裙的长发女性，她站在黑色背景前，头顶有一束光照在她身上。",
         "filenameSuggestions": [
-          "白色连衣裙长发女性.jpg"
+          "白色连衣裙长发女子.jpg"
         ],
-        "displayTitle": "白色连衣裙长发女性",
+        "displayTitle": "白色连衣裙长发女子",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/全身构图/77626b0163034470c6bb69668371dc55.jpg",
@@ -158651,15 +158647,14 @@
         "third": "人像",
         "keywords": [
           "长发",
-          "商务套装",
-          "通勤",
-          "女性"
+          "动漫",
+          "全身构图"
         ],
-        "description": "一位穿着商务套装的女性坐在地铁车厢内。",
+        "description": "一位穿着深蓝色西装套装的女性坐在地铁车厢内，双腿交叉，脚穿黑色高跟鞋。",
         "filenameSuggestions": [
-          "长发商务套装通勤女性.jpg"
+          "通勤动漫女性.jpg"
         ],
-        "displayTitle": "长发商务套装通勤女性",
+        "displayTitle": "通勤动漫女性",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/动漫/人像/77626b0140242331456649670749945e.jpg",
@@ -158734,11 +158729,11 @@
           "草地",
           "蓝天"
         ],
-        "description": "图片中有白色的房子，蓝色的屋顶，绿色的草地和蓝天。",
+        "description": "图片中有白色的房子，绿色的草地和蓝色的天空。",
         "filenameSuggestions": [
-          "白色房子蓝色屋顶绿色草地蓝天.jpg"
+          "白色房子绿色草地蓝天.jpg"
         ],
-        "displayTitle": "白色房子蓝色屋顶绿色草地蓝天",
+        "displayTitle": "白色房子绿色草地蓝天",
         "confidence": 0.9,
         "reasoning": "R3",
         "path": "wallpaper/mobile/风景/建筑/77626b01a300321d7f69a206f145fbb2.jpg",
@@ -158769,15 +158764,17 @@
         "secondary": "萌宠",
         "third": "猫咪",
         "keywords": [
-          "猫咪"
+          "猫咪",
+          "萌宠",
+          "橘色"
         ],
-        "description": "一只橘色的猫从窗帘后面探出头。",
+        "description": "图片中有一只橘色的猫咪，眼睛大而圆，背景是浅色的窗帘。",
         "filenameSuggestions": [
-          "橘猫.jpg"
+          "橘色猫咪.jpg"
         ],
-        "displayTitle": "橘猫",
+        "displayTitle": "橘色猫咪",
         "confidence": 0.9,
-        "reasoning": "R1",
+        "reasoning": "R2",
         "path": "wallpaper/mobile/萌宠/猫咪/77626b01ae98e7af98293ac6389c0d8d.jpg",
         "aiFilename": "77626b01ae98e7af98293ac6389c0d8d.jpg"
       }
@@ -158807,16 +158804,15 @@
         "third": "半身",
         "keywords": [
           "长发",
-          "半身",
-          "白色上衣",
-          "牛仔裤"
+          "上衣",
+          "牛仔裤",
+          "半身"
         ],
-        "description": "图片展示了一位穿着白色长袖上衣和浅蓝色牛仔裤的女性，她有着黑色长发。",
+        "description": "图片中是一位穿着白色长袖上衣和浅蓝色牛仔裤的女性，她有着黑色长发，坐在木质背景前。",
         "filenameSuggestions": [
-          "白色上衣牛仔裤半身1.jpg",
-          "白色上衣牛仔裤半身2.jpg"
+          "白色上衣牛仔裤长发半身.jpg"
         ],
-        "displayTitle": "白色上衣牛仔裤半身",
+        "displayTitle": "白色上衣牛仔裤长发半身",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/半身/77626b01b3a3868e2e88cab884c24bde.jpg",
@@ -158888,15 +158884,15 @@
         "third": "人像",
         "keywords": [
           "长发",
-          "侧颜",
-          "动漫",
-          "人物"
+          "红眼",
+          "连衣裙",
+          "全身构图"
         ],
-        "description": "图片展示了一位身穿黑色连衣裙的长发女性动漫人物，她戴着金色头饰和耳环，背景为蓝色。",
+        "description": "图片展示了一位身穿黑色连衣裙的女性，她有着长而黑色的头发和红色的眼睛。",
         "filenameSuggestions": [
-          "长发侧颜动漫人物.jpg"
+          "长发红眼黑裙.jpg"
         ],
-        "displayTitle": "长发侧颜动漫人物",
+        "displayTitle": "长发红眼黑裙",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/动漫/人像/77626b01d1f0a69bdc4a15c02f7a71ef.jpg",
@@ -159089,13 +159085,14 @@
         "third": "特写",
         "keywords": [
           "长发",
-          "特写"
+          "特写",
+          "T恤"
         ],
-        "description": "图片中是一位穿着白色T恤的女生，头发扎成马尾辫。",
+        "description": "图片中是一位穿着白色T恤的女性，她的头发是长发的发型。",
         "filenameSuggestions": [
-          "白色上衣女生.jpg"
+          "白色T恤女生特写.jpg"
         ],
-        "displayTitle": "白色上衣女生",
+        "displayTitle": "白色T恤女生特写",
         "confidence": 0.9,
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/特写/77626b01f43f091fcab84987c0ea7d40.jpg",
@@ -159165,11 +159162,11 @@
         "secondary": "动漫",
         "third": "卡通角色",
         "keywords": [
-          "卡通角色",
           "卡通耳朵",
-          "黑色头发"
+          "黑色头发",
+          "卡通玩偶"
         ],
-        "description": "图片中有一个卡通风格的黑色耳朵配饰，背景是白色墙壁。",
+        "description": "图片展示了一个卡通风格的耳朵配饰，佩戴者有一头黑色的头发，并拿着一个白色的卡通玩偶。",
         "filenameSuggestions": [
           "卡通耳朵配饰.jpg"
         ],
@@ -159204,17 +159201,17 @@
         "secondary": "动漫",
         "third": "二次元",
         "keywords": [
-          "长发",
           "二次元",
-          "半身"
+          "半身",
+          "动漫"
         ],
-        "description": "图片展示了一位穿着粉色水手服的女性，背景为白色墙壁。",
+        "description": "图片中有一个穿着粉色水手服的女性，背景是白色墙壁。",
         "filenameSuggestions": [
-          "二次元女生.jpg"
+          "二次元半身构图.jpg"
         ],
-        "displayTitle": "二次元女生",
+        "displayTitle": "二次元半身构图",
         "confidence": 0.9,
-        "reasoning": "R2 动漫与插画：根据人物的服装和整体画风，可以判断这是一幅二次元的插画作品。",
+        "reasoning": "R1",
         "path": "wallpaper/mobile/动漫/二次元/77626b019e4d89ad365b601afd0ee78e.jpg",
         "aiFilename": "77626b019e4d89ad365b601afd0ee78e.jpg"
       }
@@ -159322,13 +159319,13 @@
         "third": "卡通角色",
         "keywords": [
           "卡通角色",
-          "动画"
+          "TomJerry"
         ],
-        "description": "图片中有两个卡通角色，分别是汤姆和杰瑞。",
+        "description": "图片中有两个卡通角色，一个蓝色的大猫和一个橙色的小老鼠，背景是厨房。",
         "filenameSuggestions": [
-          "Tom and Jerry"
+          "TomJerryCartoonRoles.jpg"
         ],
-        "displayTitle": "汤姆杰瑞",
+        "displayTitle": "汤姆杰瑞卡通角色",
         "confidence": 0.9,
         "reasoning": "R2",
         "path": "wallpaper/mobile/动漫/卡通角色/77626b0137a0cc3319e76c36e496e562.jpg",
@@ -159442,7 +159439,7 @@
           "半身",
           "动漫"
         ],
-        "description": "图片展示了一位穿着黑色连衣裙和蓝色袜装的女性，背景是绿色的植物。",
+        "description": "图片展示了一位穿着黑色连衣裙和蓝色渐变袜子的女性，背景是户外绿色植物。",
         "filenameSuggestions": [
           "二次元半身构图.jpg"
         ],
@@ -159480,7 +159477,7 @@
           "长发",
           "背影"
         ],
-        "description": "图中有一个长发背影，穿着蓝色上衣和黄色裙子，躺在草地上。",
+        "description": "图中有一个长发背影，她穿着蓝色上衣和黄色裙子，脚穿红色高跟鞋和白色袜子，趴在草地上。",
         "filenameSuggestions": [
           "长发背影.jpg"
         ],
@@ -159874,11 +159871,13 @@
         "secondary": "人像",
         "third": "全身构图",
         "keywords": [
-          "长发",
           "半身",
-          "室内"
+          "背影",
+          "侧颜",
+          "室内",
+          "自然光"
         ],
-        "description": "图片中展示了一位穿着黑色背心和灰色裤子的女性，她躺在一张床上，手持手机自拍。",
+        "description": "图片展示了一位穿着黑色背心和灰色裤子的女性，她躺在白色床上，背景为浅色墙壁。",
         "filenameSuggestions": [
           "黑色背心灰色裤子.jpg"
         ],
@@ -159911,11 +159910,10 @@
         "secondary": "动漫",
         "third": "二次元",
         "keywords": [
-          "长发",
-          "动漫",
-          "全身构图"
+          "二次元",
+          "人物"
         ],
-        "description": "四位二次元风格的女性角色，背景为粉色。",
+        "description": "四个二次元风格的动画人物，背景为粉色。",
         "filenameSuggestions": [
           "二次元人物.jpg"
         ],
@@ -160772,7 +160770,7 @@
           "日落",
           "海滨"
         ],
-        "description": "图片展示了一群人在海边冲浪的场景，夕阳西下，天空呈现出温暖的橙黄色调。",
+        "description": "图片展示了一个日落时分的海滩景象，几个人在水中行走，背景是夕阳和树木。",
         "filenameSuggestions": [
           "日落海滩.jpg"
         ],
@@ -163380,6 +163378,821 @@
         "reasoning": "R3",
         "path": "wallpaper/mobile/风景/建筑/f7d5ee74393a4c6d9495877a3eaf3290.jpeg",
         "aiFilename": "f7d5ee74393a4c6d9495877a3eaf3290.jpeg"
+      }
+    },
+    "wallpaper/mobile/动漫/人像/1e8b8c8a4cbc424a8734024702e15ebe.jpeg": {
+      "category": "动漫",
+      "subcategory": "人像",
+      "filename": "1e8b8c8a4cbc424a8734024702e15ebe.jpeg",
+      "createdAt": "2026-11-29T21:44:01.934Z",
+      "cdnTag": "v1.5.60",
+      "size": 4496703,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1773,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "人像",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "人像",
+        "keywords": [
+          "长发",
+          "蓝发",
+          "全身构图"
+        ],
+        "description": "图片中展示了一位穿着白色上衣和黑色短裤的女性，她有着蓝色的长发。",
+        "filenameSuggestions": [
+          "长发蓝发白衣黑短裤.jpg"
+        ],
+        "displayTitle": "长发蓝发白衣黑短裤",
+        "confidence": 0.9,
+        "reasoning": "R1",
+        "path": "wallpaper/mobile/动漫/人像/1e8b8c8a4cbc424a8734024702e15ebe.jpeg",
+        "aiFilename": "1e8b8c8a4cbc424a8734024702e15ebe.jpeg"
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/1ea1a7d4ab134af6bb5a07c36d3e1da9.jpeg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "1ea1a7d4ab134af6bb5a07c36d3e1da9.jpeg",
+      "createdAt": "2026-11-29T21:44:01.935Z",
+      "cdnTag": "v1.5.60",
+      "size": 4312759,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2152,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "长发",
+          "二次元",
+          "冷色调",
+          "特写"
+        ],
+        "description": "图片展示了一位长发女孩，她穿着白色上衣和黑色裙子，坐在一个发光的立方体旁边。",
+        "filenameSuggestions": [
+          "长发女孩.jpg"
+        ],
+        "displayTitle": "长发女孩",
+        "confidence": 0.9,
+        "reasoning": "R1",
+        "path": "wallpaper/mobile/动漫/二次元/1ea1a7d4ab134af6bb5a07c36d3e1da9.jpeg",
+        "aiFilename": "1ea1a7d4ab134af6bb5a07c36d3e1da9.jpeg"
+      }
+    },
+    "wallpaper/mobile/风景/森林/2a8b9ce1d6354052946efbeba9aec5a6.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "2a8b9ce1d6354052946efbeba9aec5a6.jpeg",
+      "createdAt": "2026-11-29T21:44:01.936Z",
+      "cdnTag": "v1.5.60",
+      "size": 5373326,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "风景",
+        "subcategory": "森林",
+        "primary": "mobile",
+        "secondary": "风景",
+        "third": "森林",
+        "keywords": [
+          "秋树",
+          "树叶",
+          "阳光",
+          "树木"
+        ],
+        "description": "图片展示了一棵大树，树叶呈现出金黄色，阳光透过树叶洒下，背景是一面墙和一个窗户。",
+        "filenameSuggestions": [
+          "秋树.jpg"
+        ],
+        "displayTitle": "秋树",
+        "confidence": 0.9,
+        "reasoning": "R3",
+        "path": "wallpaper/mobile/风景/森林/2a8b9ce1d6354052946efbeba9aec5a6.jpeg",
+        "aiFilename": "2a8b9ce1d6354052946efbeba9aec5a6.jpeg"
+      }
+    },
+    "wallpaper/mobile/插画/萌宠/2becc4424758492b912d82c327aed1e1.jpeg": {
+      "category": "插画",
+      "subcategory": "萌宠",
+      "filename": "2becc4424758492b912d82c327aed1e1.jpeg",
+      "createdAt": "2026-11-29T21:44:01.938Z",
+      "cdnTag": "v1.5.60",
+      "size": 2129453,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1774,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "插画",
+        "subcategory": "萌宠",
+        "primary": "mobile",
+        "secondary": "插画",
+        "third": "萌宠",
+        "keywords": [
+          "卡通角色",
+          "萌宠",
+          "通用"
+        ],
+        "description": "一只白色的卡通熊猫，脸颊上有红色斑点，站在蓝色背景前。",
+        "filenameSuggestions": [
+          "白色卡通熊猫.jpg"
+        ],
+        "displayTitle": "白色卡通熊猫",
+        "confidence": 0.9,
+        "reasoning": "R2",
+        "path": "wallpaper/mobile/插画/萌宠/2becc4424758492b912d82c327aed1e1.jpeg",
+        "aiFilename": "2becc4424758492b912d82c327aed1e1.jpeg"
+      }
+    },
+    "wallpaper/mobile/动漫/卡通角色/2c69621151934509baa6d55d4c79b71e.jpeg": {
+      "category": "动漫",
+      "subcategory": "卡通角色",
+      "filename": "2c69621151934509baa6d55d4c79b71e.jpeg",
+      "createdAt": "2026-11-29T21:44:01.938Z",
+      "cdnTag": "v1.5.60",
+      "size": 3074577,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1773,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "卡通角色",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "卡通角色",
+        "keywords": [
+          "卡通角色",
+          "云朵",
+          "蓝天白云"
+        ],
+        "description": "两个卡通人物坐在一朵云上，背景是蓝天白云。",
+        "filenameSuggestions": [
+          "云朵上的卡通人物.jpg"
+        ],
+        "displayTitle": "云朵上的卡通人物",
+        "confidence": 0.9,
+        "reasoning": "R2",
+        "path": "wallpaper/mobile/动漫/卡通角色/2c69621151934509baa6d55d4c79b71e.jpeg",
+        "aiFilename": "2c69621151934509baa6d55d4c79b71e.jpeg"
+      }
+    },
+    "wallpaper/mobile/插画/通用/75e79f54e79a48909d68d7f23a9a5ec6.jpeg": {
+      "category": "插画",
+      "subcategory": "通用",
+      "filename": "75e79f54e79a48909d68d7f23a9a5ec6.jpeg",
+      "createdAt": "2026-11-29T21:44:01.941Z",
+      "cdnTag": "v1.5.60",
+      "size": 6819060,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "插画",
+        "subcategory": "通用",
+        "primary": "mobile",
+        "secondary": "插画",
+        "third": "通用",
+        "keywords": [
+          "树影",
+          "蝴蝶",
+          "阳光",
+          "地面"
+        ],
+        "description": "图片中有三只蝴蝶在阳光下飞舞，背景是树的阴影投射在地面上。",
+        "filenameSuggestions": [
+          "树影蝴蝶.jpg"
+        ],
+        "displayTitle": "树影蝴蝶",
+        "confidence": 0.9,
+        "reasoning": "R2",
+        "path": "wallpaper/mobile/插画/通用/75e79f54e79a48909d68d7f23a9a5ec6.jpeg",
+        "aiFilename": "75e79f54e79a48909d68d7f23a9a5ec6.jpeg"
+      }
+    },
+    "wallpaper/mobile/动漫/动漫/81a4aea3f72940acad747e0ace4c9448.jpg": {
+      "category": "动漫",
+      "subcategory": "动漫",
+      "filename": "81a4aea3f72940acad747e0ace4c9448.jpg",
+      "createdAt": "2026-11-29T21:44:01.942Z",
+      "cdnTag": "v1.5.60",
+      "size": 416038,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1565,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "动漫",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "动漫",
+        "keywords": [
+          "长发",
+          "动漫",
+          "全身构图"
+        ],
+        "description": "图片展示了一个长发动漫人物的全身构图。",
+        "filenameSuggestions": [
+          "长发动漫人物全身构图.jpg"
+        ],
+        "displayTitle": "长发动漫人物全身构图",
+        "confidence": 0.9,
+        "reasoning": "R2",
+        "path": "wallpaper/mobile/动漫/动漫/81a4aea3f72940acad747e0ace4c9448.jpg",
+        "aiFilename": "81a4aea3f72940acad747e0ace4c9448.jpg"
+      }
+    },
+    "wallpaper/mobile/动漫/动漫/77626b01a10ed5470e3fac1275d527d9.jpg": {
+      "category": "动漫",
+      "subcategory": "动漫",
+      "filename": "77626b01a10ed5470e3fac1275d527d9.jpg",
+      "createdAt": "2026-11-29T21:44:01.942Z",
+      "cdnTag": "v1.5.60",
+      "size": 638848,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2418,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "动漫",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "动漫",
+        "keywords": [
+          "长发",
+          "动漫",
+          "红色西装"
+        ],
+        "description": "图片展示了一位穿着红色西装的女性，她有着长头发。",
+        "filenameSuggestions": [
+          "红色西装长发女性.jpg"
+        ],
+        "displayTitle": "红色西装长发女性",
+        "confidence": 0.9,
+        "reasoning": "R2",
+        "path": "wallpaper/mobile/动漫/动漫/77626b01a10ed5470e3fac1275d527d9.jpg",
+        "aiFilename": "77626b01a10ed5470e3fac1275d527d9.jpg"
+      }
+    },
+    "wallpaper/mobile/人像/特写/77626b01a7058567ad8432623cfca321.jpg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "77626b01a7058567ad8432623cfca321.jpg",
+      "createdAt": "2026-11-29T21:44:01.944Z",
+      "cdnTag": "v1.5.60",
+      "size": 470133,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2304,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "特写",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "特写",
+        "keywords": [
+          "长发"
+        ],
+        "description": "图中是一位长发女性在浴缸里洗澡的场景。",
+        "filenameSuggestions": [
+          "长发.jpg"
+        ],
+        "displayTitle": "长发",
+        "confidence": 0.9,
+        "reasoning": "R1",
+        "path": "wallpaper/mobile/人像/特写/77626b01a7058567ad8432623cfca321.jpg",
+        "aiFilename": "77626b01a7058567ad8432623cfca321.jpg"
+      }
+    },
+    "wallpaper/mobile/动漫/卡通角色/77626b01c4ebb1b09f8a47299c6522ab.jpg": {
+      "category": "动漫",
+      "subcategory": "卡通角色",
+      "filename": "77626b01c4ebb1b09f8a47299c6522ab.jpg",
+      "createdAt": "2026-11-29T21:44:01.950Z",
+      "cdnTag": "v1.5.60",
+      "size": 450632,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "卡通角色",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "卡通角色",
+        "keywords": [
+          "卡通角色"
+        ],
+        "description": "卡通风格的多个角色插图。",
+        "filenameSuggestions": [
+          "卡通角色.jpg"
+        ],
+        "displayTitle": "卡通角色",
+        "confidence": 0.9,
+        "reasoning": "R2",
+        "path": "wallpaper/mobile/动漫/卡通角色/77626b01c4ebb1b09f8a47299c6522ab.jpg",
+        "aiFilename": "77626b01c4ebb1b09f8a47299c6522ab.jpg"
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/77626b01df81df3a6bb47a7b72c3d931.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "77626b01df81df3a6bb47a7b72c3d931.jpg",
+      "createdAt": "2026-11-29T21:44:01.952Z",
+      "cdnTag": "v1.5.60",
+      "size": 875946,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "蓝色短发",
+          "全身构图",
+          "二次元"
+        ],
+        "description": "图片展示了一位穿着白色上衣和深蓝色短裙的女性，她站在海边岩石上，背景是蓝天白云和大海。",
+        "filenameSuggestions": [
+          "蓝色短发女生全身构图.jpg"
+        ],
+        "displayTitle": "蓝色短发女生全身构图",
+        "confidence": 0.9,
+        "reasoning": "R1",
+        "path": "wallpaper/mobile/动漫/二次元/77626b01df81df3a6bb47a7b72c3d931.jpg",
+        "aiFilename": "77626b01df81df3a6bb47a7b72c3d931.jpg"
+      }
+    },
+    "wallpaper/mobile/风景/森林/77626b01f09e876b6e75252ea16a9f72.jpg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "77626b01f09e876b6e75252ea16a9f72.jpg",
+      "createdAt": "2026-11-29T21:44:01.955Z",
+      "cdnTag": "v1.5.60",
+      "size": 696620,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2336,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "风景",
+        "subcategory": "森林",
+        "primary": "mobile",
+        "secondary": "风景",
+        "third": "森林",
+        "keywords": [
+          "自然纹理",
+          "木质",
+          "绿色液体"
+        ],
+        "description": "图片展示了一块带有明显年轮的木头表面，上方覆盖着绿色的液体。",
+        "filenameSuggestions": [
+          "木纹与液体.jpg"
+        ],
+        "displayTitle": "木纹与液体",
+        "confidence": 0.9,
+        "reasoning": "R3",
+        "path": "wallpaper/mobile/风景/森林/77626b01f09e876b6e75252ea16a9f72.jpg",
+        "aiFilename": "77626b01f09e876b6e75252ea16a9f72.jpg"
+      }
+    },
+    "wallpaper/mobile/动漫/动漫/77626b01f751ddc1efaefaa0d6720924.jpg": {
+      "category": "动漫",
+      "subcategory": "动漫",
+      "filename": "77626b01f751ddc1efaefaa0d6720924.jpg",
+      "createdAt": "2026-11-29T21:44:01.956Z",
+      "cdnTag": "v1.5.60",
+      "size": 364513,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1620,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "动漫",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "动漫",
+        "keywords": [
+          "长发",
+          "动漫",
+          "全身构图"
+        ],
+        "description": "图片中有一个穿着白色上衣的动漫女孩，头发是灰色的，眼睛是蓝色的。",
+        "filenameSuggestions": [
+          "灰发蓝眼动漫女孩.jpg"
+        ],
+        "displayTitle": "灰发蓝眼动漫女孩",
+        "confidence": 0.9,
+        "reasoning": "R2",
+        "path": "wallpaper/mobile/动漫/动漫/77626b01f751ddc1efaefaa0d6720924.jpg",
+        "aiFilename": "77626b01f751ddc1efaefaa0d6720924.jpg"
+      }
+    },
+    "wallpaper/mobile/人像/半身/77626b012d7edfc7bb20d3c22c85ed20.jpg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "77626b012d7edfc7bb20d3c22c85ed20.jpg",
+      "createdAt": "2026-11-29T21:44:01.962Z",
+      "cdnTag": "v1.5.60",
+      "size": 441544,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2304,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "半身",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "半身",
+        "keywords": [
+          "半身",
+          "吊带",
+          "白色"
+        ],
+        "description": "图片展示了一位穿着白色吊带的女性，背景为模糊的自然风光。",
+        "filenameSuggestions": [
+          "白色吊带半身.jpg"
+        ],
+        "displayTitle": "白色吊带半身",
+        "confidence": 0.9,
+        "reasoning": "R1",
+        "path": "wallpaper/mobile/人像/半身/77626b012d7edfc7bb20d3c22c85ed20.jpg",
+        "aiFilename": "77626b012d7edfc7bb20d3c22c85ed20.jpg"
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/77626b018d60d96683f031a88c0323fa.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "77626b018d60d96683f031a88c0323fa.jpg",
+      "createdAt": "2026-11-29T21:44:01.968Z",
+      "cdnTag": "v1.5.60",
+      "size": 429966,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "长发",
+          "动漫",
+          "人像"
+        ],
+        "description": "图片展示了一个绿色头发的动漫风格的人物形象。",
+        "filenameSuggestions": [
+          "绿发动漫人像.jpg"
+        ],
+        "displayTitle": "绿发动漫人像",
+        "confidence": 0.9,
+        "reasoning": "R1",
+        "path": "wallpaper/mobile/动漫/二次元/77626b018d60d96683f031a88c0323fa.jpg",
+        "aiFilename": "77626b018d60d96683f031a88c0323fa.jpg"
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/77626b018fdaf9be6c3526a9f69c9bb9.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "77626b018fdaf9be6c3526a9f69c9bb9.jpg",
+      "createdAt": "2026-11-29T21:44:01.968Z",
+      "cdnTag": "v1.5.60",
+      "size": 1030400,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "动漫",
+          "二次元",
+          "全身构图"
+        ],
+        "description": "图中展示了一个动漫风格的男性人物，身穿黑色T恤，背景为黑白水墨风格。",
+        "filenameSuggestions": [
+          "动漫人物.jpg"
+        ],
+        "displayTitle": "动漫人物",
+        "confidence": 0.9,
+        "reasoning": "R2",
+        "path": "wallpaper/mobile/动漫/二次元/77626b018fdaf9be6c3526a9f69c9bb9.jpg",
+        "aiFilename": "77626b018fdaf9be6c3526a9f69c9bb9.jpg"
+      }
+    },
+    "wallpaper/mobile/插画/动漫/77626b019bcd0ed45d109d8e85193f8f.jpg": {
+      "category": "插画",
+      "subcategory": "动漫",
+      "filename": "77626b019bcd0ed45d109d8e85193f8f.jpg",
+      "createdAt": "2026-11-29T21:44:01.969Z",
+      "cdnTag": "v1.5.60",
+      "size": 802617,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "插画",
+        "subcategory": "动漫",
+        "primary": "mobile",
+        "secondary": "插画",
+        "third": "动漫",
+        "keywords": [
+          "动漫",
+          "侧颜",
+          "黑白"
+        ],
+        "description": "这是一幅描绘动漫风格的侧脸人物画像，采用黑白色彩。",
+        "filenameSuggestions": [
+          "动漫侧脸.jpg"
+        ],
+        "displayTitle": "动漫侧脸",
+        "confidence": 0.9,
+        "reasoning": "R2",
+        "path": "wallpaper/mobile/插画/动漫/77626b019bcd0ed45d109d8e85193f8f.jpg",
+        "aiFilename": "77626b019bcd0ed45d109d8e85193f8f.jpg"
+      }
+    },
+    "wallpaper/mobile/插画/古装/77626b0183a290690a3ae89d4818025b.jpg": {
+      "category": "插画",
+      "subcategory": "古装",
+      "filename": "77626b0183a290690a3ae89d4818025b.jpg",
+      "createdAt": "2026-11-29T21:44:01.975Z",
+      "cdnTag": "v1.5.60",
+      "size": 502576,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "插画",
+        "subcategory": "古装",
+        "primary": "mobile",
+        "secondary": "插画",
+        "third": "古装",
+        "keywords": [
+          "长发",
+          "古装",
+          "全身构图"
+        ],
+        "description": "图中展示了一位身穿传统古装的女性，背景为室内环境。",
+        "filenameSuggestions": [
+          "古装人物全身构图.jpg"
+        ],
+        "displayTitle": "古装人物全身构图",
+        "confidence": 0.9,
+        "reasoning": "R1",
+        "path": "wallpaper/mobile/插画/古装/77626b0183a290690a3ae89d4818025b.jpg",
+        "aiFilename": "77626b0183a290690a3ae89d4818025b.jpg"
+      }
+    },
+    "wallpaper/mobile/动漫/人像/77626b0195940d62e9209e8becd8ec9c.jpg": {
+      "category": "动漫",
+      "subcategory": "人像",
+      "filename": "77626b0195940d62e9209e8becd8ec9c.jpg",
+      "createdAt": "2026-11-29T21:44:01.984Z",
+      "cdnTag": "v1.5.60",
+      "size": 523454,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2346,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "人像",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "人像",
+        "keywords": [
+          "长发",
+          "动漫",
+          "侧颜"
+        ],
+        "description": "图片展示了一个动漫风格的女性角色，她有着蓝色的长发和绿色的眼睛。",
+        "filenameSuggestions": [
+          "蓝色头发绿色眼睛.jpg"
+        ],
+        "displayTitle": "蓝色头发绿色眼睛",
+        "confidence": 0.9,
+        "reasoning": "R1",
+        "path": "wallpaper/mobile/动漫/人像/77626b0195940d62e9209e8becd8ec9c.jpg",
+        "aiFilename": "77626b0195940d62e9209e8becd8ec9c.jpg"
+      }
+    },
+    "wallpaper/mobile/风景/雪山/bb1173d09e8949b99c47dde80d50577e.jpg": {
+      "category": "风景",
+      "subcategory": "雪山",
+      "filename": "bb1173d09e8949b99c47dde80d50577e.jpg",
+      "createdAt": "2026-11-29T21:44:01.986Z",
+      "cdnTag": "v1.5.60",
+      "size": 496307,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "风景",
+        "subcategory": "雪山",
+        "primary": "mobile",
+        "secondary": "风景",
+        "third": "雪山",
+        "keywords": [
+          "雪山",
+          "星空",
+          "日落"
+        ],
+        "description": "图片展示了一座位于雪山上的小木屋，背景是壮丽的星空和日落。",
+        "filenameSuggestions": [
+          "雪山小屋.jpg"
+        ],
+        "displayTitle": "雪山小屋",
+        "confidence": 0.9,
+        "reasoning": "R3",
+        "path": "wallpaper/mobile/风景/雪山/bb1173d09e8949b99c47dde80d50577e.jpg",
+        "aiFilename": "bb1173d09e8949b99c47dde80d50577e.jpg"
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/dbbd9f93ae8c456ea05d1029a4c16d86.jpeg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "dbbd9f93ae8c456ea05d1029a4c16d86.jpeg",
+      "createdAt": "2026-11-29T21:44:01.987Z",
+      "cdnTag": "v1.5.60",
+      "size": 4151347,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1788,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "长发",
+          "白色T恤",
+          "黑色百褶裙",
+          "黑色长筒袜",
+          "全身构图"
+        ],
+        "description": "图中有一个穿着白色T恤、黑色百褶裙和黑色长筒袜的长发女孩站在树下。",
+        "filenameSuggestions": [
+          "长发 白色T恤 黑色百褶裙 黑色长筒袜.jpg"
+        ],
+        "displayTitle": "长发 白色T恤 黑色百褶裙 黑色长筒袜",
+        "confidence": 0.9,
+        "reasoning": "R1",
+        "path": "wallpaper/mobile/动漫/二次元/dbbd9f93ae8c456ea05d1029a4c16d86.jpeg",
+        "aiFilename": "dbbd9f93ae8c456ea05d1029a4c16d86.jpeg"
+      }
+    },
+    "wallpaper/mobile/动漫/人像/f0012d4f387d4621a7618e972df24337.jpeg": {
+      "category": "动漫",
+      "subcategory": "人像",
+      "filename": "f0012d4f387d4621a7618e972df24337.jpeg",
+      "createdAt": "2026-11-29T21:44:01.988Z",
+      "cdnTag": "v1.5.60",
+      "size": 3398222,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1788,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "人像",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "人像",
+        "keywords": [
+          "长发",
+          "黑色连衣裙",
+          "全身构图"
+        ],
+        "description": "图片中展示了一位穿着黑色连衣裙的女性，背景为湖水和远处的山脉。",
+        "filenameSuggestions": [
+          "长发 黑色连衣裙 全身构图.jpg"
+        ],
+        "displayTitle": "长发 黑色连衣裙 全身构图",
+        "confidence": 0.9,
+        "reasoning": "R1",
+        "path": "wallpaper/mobile/动漫/人像/f0012d4f387d4621a7618e972df24337.jpeg",
+        "aiFilename": "f0012d4f387d4621a7618e972df24337.jpeg"
       }
     }
   }
