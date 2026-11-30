@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "mobile",
-  "lastUpdated": "2026-11-30 05:00:05",
-  "count": 4823,
+  "lastUpdated": "2026-11-30 19:20:16",
+  "count": 5103,
   "images": {
     "wallpaper/mobile/IP形象/乌萨奇/乌萨奇&小八&小熊_睡衣裹被贴贴.png": {
       "category": "IP形象",
@@ -172468,6 +172468,6446 @@
         "reasoning": "R1",
         "path": "wallpaper/mobile/人像/全身构图/cd626042c61340e78cf8c586312b51d7.jpg",
         "aiFilename": "cd626042c61340e78cf8c586312b51d7.jpg"
+      }
+    },
+    "wallpaper/mobile/风景/城市/5582d2b169b741bb8c03b0ec416ba56a.jpeg": {
+      "category": "风景",
+      "subcategory": "城市",
+      "filename": "5582d2b169b741bb8c03b0ec416ba56a.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5755246,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/城市/10e4304c58734f2796982f4cf5d3aaca.jpeg": {
+      "category": "风景",
+      "subcategory": "城市",
+      "filename": "10e4304c58734f2796982f4cf5d3aaca.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2833733,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/冬日雪景/1407f3eee35e45e28fc67392e4f5af1d.jpeg": {
+      "category": "风景",
+      "subcategory": "冬日雪景",
+      "filename": "1407f3eee35e45e28fc67392e4f5af1d.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4003584,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/冬日雪景/77626b012203deff7ca61c4539416cec.jpg": {
+      "category": "风景",
+      "subcategory": "冬日雪景",
+      "filename": "77626b012203deff7ca61c4539416cec.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 589242,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/冬日雪景/6cba3b9743e44b3c9e47c318c969e583.jpeg": {
+      "category": "风景",
+      "subcategory": "冬日雪景",
+      "filename": "6cba3b9743e44b3c9e47c318c969e583.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4485715,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/冬日雪景/77626b011cd957a18dfaebb71143ef35.jpg": {
+      "category": "风景",
+      "subcategory": "冬日雪景",
+      "filename": "77626b011cd957a18dfaebb71143ef35.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1004657,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2337,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/星空/1f8b8c29bcbf41d18d9e4daa38424b29.jpeg": {
+      "category": "风景",
+      "subcategory": "星空",
+      "filename": "1f8b8c29bcbf41d18d9e4daa38424b29.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6495691,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/星空/6c82aef460174e98b70705a3a1781a6e.jpeg": {
+      "category": "风景",
+      "subcategory": "星空",
+      "filename": "6c82aef460174e98b70705a3a1781a6e.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3203033,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/星空/1cc7ae19430742309b6a0750bd9da464.jpeg": {
+      "category": "风景",
+      "subcategory": "星空",
+      "filename": "1cc7ae19430742309b6a0750bd9da464.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2723461,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/星空/7f1521180f7f41a3b1c9639f95d672c0.jpeg": {
+      "category": "风景",
+      "subcategory": "星空",
+      "filename": "7f1521180f7f41a3b1c9639f95d672c0.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3931135,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/星空/77626b014686c19dba6180601ce65830.jpg": {
+      "category": "风景",
+      "subcategory": "星空",
+      "filename": "77626b014686c19dba6180601ce65830.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 643942,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1620,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/星空/9ab6078a8053440da32fc62f9005482a.jpeg": {
+      "category": "风景",
+      "subcategory": "星空",
+      "filename": "9ab6078a8053440da32fc62f9005482a.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3383557,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/4edd914e335948099111cb660aef26fe.jpeg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "4edd914e335948099111cb660aef26fe.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4154007,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/4f29b33e682944c2980a0e0d3c514f46.jpeg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "4f29b33e682944c2980a0e0d3c514f46.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3681280,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1728,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/0e39d99435204e9194aeda56f9e3fdc1.jpeg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "0e39d99435204e9194aeda56f9e3fdc1.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3978596,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/77626b01d927ae9d916aeb803d4f215d.jpg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "77626b01d927ae9d916aeb803d4f215d.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 843254,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/77626b0161810320de67f7afa92a30b4.jpg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "77626b0161810320de67f7afa92a30b4.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 943486,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/77626b01208136a40be62003d002a357.jpg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "77626b01208136a40be62003d002a357.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1062644,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/59db037ec4fe4d1c8bf06f51245d8a46.jpeg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "59db037ec4fe4d1c8bf06f51245d8a46.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4314415,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/60376ae3d06841a28d53f5d97b1d0fb7.jpeg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "60376ae3d06841a28d53f5d97b1d0fb7.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4242050,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1771,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/0a02f2d38efa4a8cb5b603edb12dd56f.jpeg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "0a02f2d38efa4a8cb5b603edb12dd56f.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4650350,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1773,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/05d3cd92af954cef9b6045e9e59a7009.jpeg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "05d3cd92af954cef9b6045e9e59a7009.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3299038,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1774,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/77626b01723989fa4c8b5a10154ae436.jpg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "77626b01723989fa4c8b5a10154ae436.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 777026,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2310,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/3f6b0a64d5f94612a8400800ac459624.jpeg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "3f6b0a64d5f94612a8400800ac459624.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5251586,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1819,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/3beff21cce024285bb94e05913232f3a.jpeg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "3beff21cce024285bb94e05913232f3a.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3124001,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/77626b011cbb273bd9a57009f095202c.jpg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "77626b011cbb273bd9a57009f095202c.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 684986,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2337,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/60e84f6a0f714f458fd7fc0489cc27e0.jpeg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "60e84f6a0f714f458fd7fc0489cc27e0.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6766164,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/海滨/523e8577c5254a7aab72727fdd3b711a.jpeg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "523e8577c5254a7aab72727fdd3b711a.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3244647,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/湖泊/2e28ca9b2fa44e7f819b4e6987abedeb.jpeg": {
+      "category": "风景",
+      "subcategory": "湖泊",
+      "filename": "2e28ca9b2fa44e7f819b4e6987abedeb.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3689016,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1773,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/湖泊/3ed6a811fec94bb4ad05babb989ebdee.jpeg": {
+      "category": "风景",
+      "subcategory": "湖泊",
+      "filename": "3ed6a811fec94bb4ad05babb989ebdee.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5641188,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/湖泊/10dc31ca3d384d57b6a168bc9b3e488e.jpeg": {
+      "category": "风景",
+      "subcategory": "湖泊",
+      "filename": "10dc31ca3d384d57b6a168bc9b3e488e.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2294500,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1771,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/湖泊/8a4f05d4dd664d68a16295f5f4c66193.jpeg": {
+      "category": "风景",
+      "subcategory": "湖泊",
+      "filename": "8a4f05d4dd664d68a16295f5f4c66193.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6012102,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1637,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/通用/76e25626f05e42819028fde46a228186.jpeg": {
+      "category": "风景",
+      "subcategory": "",
+      "filename": "76e25626f05e42819028fde46a228186.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2429795,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1766,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/通用/33ce08e3aee0454f8116894a652235f8.jpeg": {
+      "category": "风景",
+      "subcategory": "",
+      "filename": "33ce08e3aee0454f8116894a652235f8.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2984951,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1779,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/通用/57662b0cb2fd4e67bf8026ba064e907f.jpeg": {
+      "category": "风景",
+      "subcategory": "",
+      "filename": "57662b0cb2fd4e67bf8026ba064e907f.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2463676,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1768,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/雨景/59dca05b15d44f7e8d4a496c7601abd2.jpeg": {
+      "category": "风景",
+      "subcategory": "雨景",
+      "filename": "59dca05b15d44f7e8d4a496c7601abd2.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2739112,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/雪山/46d1b5cf0de74b3bab5ef7fcc50fe30b.jpeg": {
+      "category": "风景",
+      "subcategory": "雪山",
+      "filename": "46d1b5cf0de74b3bab5ef7fcc50fe30b.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4824261,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/雪山/77626b01fdfdee96b5ab7b404dbbc6c5.jpg": {
+      "category": "风景",
+      "subcategory": "雪山",
+      "filename": "77626b01fdfdee96b5ab7b404dbbc6c5.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 949024,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2341,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/雪山/77626b017c3a65627880e39e20767555.jpg": {
+      "category": "风景",
+      "subcategory": "雪山",
+      "filename": "77626b017c3a65627880e39e20767555.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 941600,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/建筑/86dff3d56f6048db932c3d742471f038.jpeg": {
+      "category": "风景",
+      "subcategory": "建筑",
+      "filename": "86dff3d56f6048db932c3d742471f038.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3596386,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/花卉/77626b01b1d98a762b742c5c5430b539.jpg": {
+      "category": "风景",
+      "subcategory": "花卉",
+      "filename": "77626b01b1d98a762b742c5c5430b539.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 351449,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/花卉/6f16ed9ef18a4b18b8abf13c202e701a.jpeg": {
+      "category": "风景",
+      "subcategory": "花卉",
+      "filename": "6f16ed9ef18a4b18b8abf13c202e701a.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5936723,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1773,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/花卉/8526f9e305a745709ae9d63faf193a3a.jpeg": {
+      "category": "风景",
+      "subcategory": "花卉",
+      "filename": "8526f9e305a745709ae9d63faf193a3a.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3635665,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1779,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/花卉/80571d7dc1e64fb8ab8b3c739d327680.jpeg": {
+      "category": "风景",
+      "subcategory": "花卉",
+      "filename": "80571d7dc1e64fb8ab8b3c739d327680.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4227150,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/花卉/76598e9e5e7147a393cd4c26b8c6f34c.jpeg": {
+      "category": "风景",
+      "subcategory": "花卉",
+      "filename": "76598e9e5e7147a393cd4c26b8c6f34c.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3344228,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1732,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/花卉/22f4f75a6cdc40579c0238ad6cc879e4.jpeg": {
+      "category": "风景",
+      "subcategory": "花卉",
+      "filename": "22f4f75a6cdc40579c0238ad6cc879e4.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6642543,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2157,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/77626b0194b7c348c0705124496877d2.jpg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "77626b0194b7c348c0705124496877d2.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1233159,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2337,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/36bdfa426ee543728224d953682b4b4b.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "36bdfa426ee543728224d953682b4b4b.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 7407413,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/19426d30b3e7480cbb7ced00ea07a0d9.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "19426d30b3e7480cbb7ced00ea07a0d9.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2329846,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/00498a1e08854981a1dd0ba338327094.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "00498a1e08854981a1dd0ba338327094.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4884005,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1775,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/7a42d7e0faf740a5be7df24bdddc52b8.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "7a42d7e0faf740a5be7df24bdddc52b8.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4099620,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/6ab01797a6194e81b3a1fc50efe8b616.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "6ab01797a6194e81b3a1fc50efe8b616.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5175749,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/719ec6a375554b33bf0e5261919180c7.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "719ec6a375554b33bf0e5261919180c7.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5165511,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2160,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/43e10f4701d840829afccf01b20a7079.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "43e10f4701d840829afccf01b20a7079.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6393980,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1771,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/32801e55b4e84fcda00344579f7d55b2.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "32801e55b4e84fcda00344579f7d55b2.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5299443,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1770,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/06ab6c01870f40989700503b4d7c8111.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "06ab6c01870f40989700503b4d7c8111.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4592726,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2861,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/6a5fab47c66b4ff193b5a8cf7038889e.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "6a5fab47c66b4ff193b5a8cf7038889e.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6158308,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2157,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/4250c4edf9e54001941cb736082d385c.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "4250c4edf9e54001941cb736082d385c.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6932548,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/森林/32dce96c34144d65830cd043bdddec88.jpeg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "32dce96c34144d65830cd043bdddec88.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4098614,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/日落/882dd656fa8a47aeacabf3de812c8a9e.jpeg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "882dd656fa8a47aeacabf3de812c8a9e.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2625352,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/日落/77626b014148fd0bad850ca9301de0ff.jpg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "77626b014148fd0bad850ca9301de0ff.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 661987,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/日落/26b0c6e84e9e475e936385b5ec1b812d.jpeg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "26b0c6e84e9e475e936385b5ec1b812d.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4923946,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/日落/146f6ffc1691443bae4f0d5b3ac559ae.jpeg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "146f6ffc1691443bae4f0d5b3ac559ae.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3778512,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1774,
+        "height": 3839,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/日落/52bfcf44e50941959d332270ad9d6b6e.jpeg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "52bfcf44e50941959d332270ad9d6b6e.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4741821,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1763,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/日落/77626b01de5c3b9e81ca51b16bd87bab.jpg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "77626b01de5c3b9e81ca51b16bd87bab.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 814359,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/日落/105bc21a68b74d659ff2ef8be4f866a2.jpeg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "105bc21a68b74d659ff2ef8be4f866a2.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2796091,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1774,
+        "height": 3839,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/日落/0189ad795394400c9a0c9b26a4620ce9.jpeg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "0189ad795394400c9a0c9b26a4620ce9.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3164381,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1766,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/日落/864f5dad6fd14014980eb770645d13ca.jpeg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "864f5dad6fd14014980eb770645d13ca.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3952411,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/日落/114e6214e90f4944b5f29f3379af9070.jpeg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "114e6214e90f4944b5f29f3379af9070.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3793598,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/风景/日落/1f863c599dc543259a7755091c718b42.jpeg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "1f863c599dc543259a7755091c718b42.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4647385,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1731,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/文字/6d26e5564b4546f9b533362524a82b3c.jpeg": {
+      "category": "通用",
+      "subcategory": "文字",
+      "filename": "6d26e5564b4546f9b533362524a82b3c.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 506139,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1771,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/文字/1c52e37f6b794989a8fc18fd3405f2eb.jpeg": {
+      "category": "通用",
+      "subcategory": "文字",
+      "filename": "1c52e37f6b794989a8fc18fd3405f2eb.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 790288,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/文字/6d938f45023544f29f30cca051994e8c.jpeg": {
+      "category": "通用",
+      "subcategory": "文字",
+      "filename": "6d938f45023544f29f30cca051994e8c.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4802967,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/文字/3394a23975a54f9daa953858519c59b7.jpeg": {
+      "category": "通用",
+      "subcategory": "文字",
+      "filename": "3394a23975a54f9daa953858519c59b7.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1555384,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1771,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/文字/57904e33f8eb43fb8667df06a4ea5e59.jpeg": {
+      "category": "通用",
+      "subcategory": "文字",
+      "filename": "57904e33f8eb43fb8667df06a4ea5e59.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4701966,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/文字/995e86f1f4a745c9b5d9541927932a09.jpeg": {
+      "category": "通用",
+      "subcategory": "文字",
+      "filename": "995e86f1f4a745c9b5d9541927932a09.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2472286,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/9ab0f128c4c147b78a5ebd1fd12ba5f3.jpeg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "9ab0f128c4c147b78a5ebd1fd12ba5f3.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2932612,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/3715e06df86c44e1a6657e6008507bd9.jpeg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "3715e06df86c44e1a6657e6008507bd9.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 333193,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/7521f613371a46d28e4929f9ce3cc40b.jpeg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "7521f613371a46d28e4929f9ce3cc40b.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5454729,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2560,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/1885a9a1cb8b440688b1105079c26e1f.jpeg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "1885a9a1cb8b440688b1105079c26e1f.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5707715,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/40c2c9a3d6cf47f6bf2b3825f02842fe.jpeg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "40c2c9a3d6cf47f6bf2b3825f02842fe.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6171054,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/77626b0118b7e36a5f1dbc4e6c5a1bcd.jpg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "77626b0118b7e36a5f1dbc4e6c5a1bcd.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 191846,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/45ad2131d2ae4556a75991f3f3a64535.jpeg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "45ad2131d2ae4556a75991f3f3a64535.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2603028,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/9e8c013d92fb4e04b5d90afe1524ea1b.jpeg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "9e8c013d92fb4e04b5d90afe1524ea1b.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6377303,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2559,
+        "height": 3839,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/52ad96a37b9744a8a954a28e6590a222.jpeg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "52ad96a37b9744a8a954a28e6590a222.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2250114,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/80733c25145d4751a529a14f5e28852b.jpeg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "80733c25145d4751a529a14f5e28852b.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5827855,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/77626b011bf79b98d274f1006eda182d.jpg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "77626b011bf79b98d274f1006eda182d.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 456002,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/77626b0189c9ed0e2615ded7cd24cf7a.jpg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "77626b0189c9ed0e2615ded7cd24cf7a.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1494459,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2337,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/通用/通用/756f17a3ee794c6795d8b8a8750420b6.jpeg": {
+      "category": "通用",
+      "subcategory": "",
+      "filename": "756f17a3ee794c6795d8b8a8750420b6.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4181710,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/7f830f8192cf46c2b0c1bc47dea1a8d2.jpeg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "7f830f8192cf46c2b0c1bc47dea1a8d2.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5736950,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/1a8ad777f60a4cc087d4e16be5cbb12f.jpeg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "1a8ad777f60a4cc087d4e16be5cbb12f.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3972122,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/77626b01946c3c919f55c34d608bb000.jpg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "77626b01946c3c919f55c34d608bb000.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 331514,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/77626b01d317f78f5891ef011f1eaca4.jpg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "77626b01d317f78f5891ef011f1eaca4.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 567079,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/4587beb30c444b3796d28b968e226b38.jpeg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "4587beb30c444b3796d28b968e226b38.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6799321,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/1a6ed1a4743d471d9a926dc8e25043d9.jpeg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "1a6ed1a4743d471d9a926dc8e25043d9.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 7018616,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/84a47c2eecf04c478ca996cdbecf8ba6.jpeg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "84a47c2eecf04c478ca996cdbecf8ba6.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2851627,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/9a0a9b7be9b8473e9cd1909476ec0c07.jpeg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "9a0a9b7be9b8473e9cd1909476ec0c07.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4405650,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2816,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/37be8245ef0f4e228b2650deabeeacb2.jpeg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "37be8245ef0f4e228b2650deabeeacb2.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5372819,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1728,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/892ba696463a45fe9365caab1727d646.jpeg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "892ba696463a45fe9365caab1727d646.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3740316,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1724,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/908d1f0f96de4d588ed5cc70c23d1c65.jpeg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "908d1f0f96de4d588ed5cc70c23d1c65.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3559502,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/半身/9a859c438bb6411e8bbd4ddc3f71ff63.jpeg": {
+      "category": "人像",
+      "subcategory": "半身",
+      "filename": "9a859c438bb6411e8bbd4ddc3f71ff63.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3642256,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/2fcc4dd2f5134cab84dc1dc50ef7f9cd.jpeg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "2fcc4dd2f5134cab84dc1dc50ef7f9cd.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2945330,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/77626b010e9eced26a7c4cceecef6008.jpg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "77626b010e9eced26a7c4cceecef6008.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 816967,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/77626b01da118b2f59ab3623c607afb6.jpg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "77626b01da118b2f59ab3623c607afb6.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 473836,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2451,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/2031402b571b4090b143bdd61c03266d.jpeg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "2031402b571b4090b143bdd61c03266d.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3646548,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1923,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/02cf115f61b840f8a820ec66f37bf742.jpeg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "02cf115f61b840f8a820ec66f37bf742.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4094913,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2944,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/926121b6ddd84463b013a1d3df17c2aa.jpeg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "926121b6ddd84463b013a1d3df17c2aa.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6550921,
+      "format": "jpeg",
+      "resolution": {
+        "width": 3072,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/3f9a7ca3d2d54155929bedee092c7f96.jpeg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "3f9a7ca3d2d54155929bedee092c7f96.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3697152,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2149,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/76fb221a5c37427aba3dfed6320241a9.jpeg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "76fb221a5c37427aba3dfed6320241a9.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2613120,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/77626b015941c6cb4ad30e04a9bc5b7c.jpg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "77626b015941c6cb4ad30e04a9bc5b7c.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 581420,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2343,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/3f4fd2664c8c4ffba88ec7c364a29d59.jpeg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "3f4fd2664c8c4ffba88ec7c364a29d59.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4750717,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2816,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/6f8158389b0547d8a480b0e2fc7b849f.jpeg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "6f8158389b0547d8a480b0e2fc7b849f.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2261327,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/13eb13e225b54e96903095ab9df742b9.jpg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "13eb13e225b54e96903095ab9df742b9.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 251595,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1928,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/97671db800ac43a69cb82169e70f5fae.jpeg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "97671db800ac43a69cb82169e70f5fae.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5203540,
+      "format": "jpeg",
+      "resolution": {
+        "width": 3456,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/特写/71f09f6a1c1d4827be085636b42ebedb.jpeg": {
+      "category": "人像",
+      "subcategory": "特写",
+      "filename": "71f09f6a1c1d4827be085636b42ebedb.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5133754,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2161,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/背影/28765f65e19b49bba6d1f18e5a1dcfa9.jpeg": {
+      "category": "人像",
+      "subcategory": "背影",
+      "filename": "28765f65e19b49bba6d1f18e5a1dcfa9.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6230926,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2816,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/背影/80a380849f4c4531bfaf9813311fb1b3.jpeg": {
+      "category": "人像",
+      "subcategory": "背影",
+      "filename": "80a380849f4c4531bfaf9813311fb1b3.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4663197,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2816,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/背影/30317b5333564d90bbf4e802676f9f54.jpeg": {
+      "category": "人像",
+      "subcategory": "背影",
+      "filename": "30317b5333564d90bbf4e802676f9f54.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3814134,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/背影/9c75e5362451498c9a4ae92d3a550094.jpeg": {
+      "category": "人像",
+      "subcategory": "背影",
+      "filename": "9c75e5362451498c9a4ae92d3a550094.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3712655,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1727,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/6ec60146671b4dcd808715662d9961ef.jpeg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "6ec60146671b4dcd808715662d9961ef.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4357178,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2846,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/460f86b1773c4f64b17102340434ff4c.jpeg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "460f86b1773c4f64b17102340434ff4c.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4561873,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2846,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/3d010873d72947caa233b4c831aff136.jpeg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "3d010873d72947caa233b4c831aff136.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3738411,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/9067fa91eb1c46c894ffdd1d35b8ecb2.jpeg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "9067fa91eb1c46c894ffdd1d35b8ecb2.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5585408,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/77626b0161262811fc595b7e408f701a.jpg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "77626b0161262811fc595b7e408f701a.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 588829,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2304,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/45f7316ce65e41f48250c64475ceab6b.jpeg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "45f7316ce65e41f48250c64475ceab6b.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4246900,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1728,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/381e0b4eb6204a1390b41db6a8e11763.jpeg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "381e0b4eb6204a1390b41db6a8e11763.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3137836,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/77626b0198b7ce30288f97af69afc313.jpg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "77626b0198b7ce30288f97af69afc313.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 623063,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2339,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/77626b01b4a0ad59ec39dbaa377d99cc.jpg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "77626b01b4a0ad59ec39dbaa377d99cc.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 309679,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/3754de253e3a45f6844fa122c409cc08.jpeg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "3754de253e3a45f6844fa122c409cc08.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 7594922,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/191655df08804f06971830fdb7271bcc.jpeg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "191655df08804f06971830fdb7271bcc.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3596687,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1721,
+        "height": 3839,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/7542d62b92e6464189e9a782b8e8a22e.jpeg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "7542d62b92e6464189e9a782b8e8a22e.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6064222,
+      "format": "jpeg",
+      "resolution": {
+        "width": 3136,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/2ab1d02a585d4a66bc6cd063e2696ffc.jpeg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "2ab1d02a585d4a66bc6cd063e2696ffc.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3168189,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/全身构图/9e09ba7a1d3b477ab2e7bacddb5ac019.jpeg": {
+      "category": "人像",
+      "subcategory": "全身构图",
+      "filename": "9e09ba7a1d3b477ab2e7bacddb5ac019.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4073215,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/侧颜/02105d0bee5f4d3392e389e5fa89d796.jpeg": {
+      "category": "人像",
+      "subcategory": "侧颜",
+      "filename": "02105d0bee5f4d3392e389e5fa89d796.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5706564,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/侧颜/2b5496ea574249a3a8a2ff986e7b965a.jpeg": {
+      "category": "人像",
+      "subcategory": "侧颜",
+      "filename": "2b5496ea574249a3a8a2ff986e7b965a.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3205128,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1773,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/侧颜/5cc38b23c1f143709f4861a2b53bcb23.jpeg": {
+      "category": "人像",
+      "subcategory": "侧颜",
+      "filename": "5cc38b23c1f143709f4861a2b53bcb23.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3911155,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/侧颜/7b8e43c95d1e4b679facd722ea7db6dc.jpeg": {
+      "category": "人像",
+      "subcategory": "侧颜",
+      "filename": "7b8e43c95d1e4b679facd722ea7db6dc.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 7229914,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/侧颜/77626b011cd619a252bd17b987cf5ba0.jpg": {
+      "category": "人像",
+      "subcategory": "侧颜",
+      "filename": "77626b011cd619a252bd17b987cf5ba0.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 817974,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2304,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/侧颜/0cfd5fbdf7004f4e9a41e5f7b2739260.jpeg": {
+      "category": "人像",
+      "subcategory": "侧颜",
+      "filename": "0cfd5fbdf7004f4e9a41e5f7b2739260.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 7109726,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/侧颜/77626b0100801f4ba4cf38418251cb9b.jpg": {
+      "category": "人像",
+      "subcategory": "侧颜",
+      "filename": "77626b0100801f4ba4cf38418251cb9b.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 371169,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2337,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/侧颜/77626b012b8945523b27944caf3bdd32.jpg": {
+      "category": "人像",
+      "subcategory": "侧颜",
+      "filename": "77626b012b8945523b27944caf3bdd32.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 395710,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2356,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/萌宠/9f45e1affdd941dbbfe99027905c6316.jpeg": {
+      "category": "人像",
+      "subcategory": "萌宠",
+      "filename": "9f45e1affdd941dbbfe99027905c6316.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2949870,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/人像/古装/77626b01375e533f7ab2171ed1b6d145.jpg": {
+      "category": "人像",
+      "subcategory": "古装",
+      "filename": "77626b01375e533f7ab2171ed1b6d145.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 554979,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2400,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/IP形象/0ade4c66943c40cdafaaa27296b58690.jpeg": {
+      "category": "插画",
+      "subcategory": "IP形象",
+      "filename": "0ade4c66943c40cdafaaa27296b58690.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4363749,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/风景/78967e6718344b67a16580623d536fc5.jpeg": {
+      "category": "插画",
+      "subcategory": "风景",
+      "filename": "78967e6718344b67a16580623d536fc5.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4762091,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1731,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/风景/346a42ea433f4bad8440d1aca3d1b9db.jpeg": {
+      "category": "插画",
+      "subcategory": "风景",
+      "filename": "346a42ea433f4bad8440d1aca3d1b9db.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3732077,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1771,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/文字/77626b01d53a695d786f13ed4871ef93.jpg": {
+      "category": "插画",
+      "subcategory": "文字",
+      "filename": "77626b01d53a695d786f13ed4871ef93.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 330558,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2337,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/通用/77626b01a5205e758cbd50cfd0f85c6a.jpg": {
+      "category": "插画",
+      "subcategory": "",
+      "filename": "77626b01a5205e758cbd50cfd0f85c6a.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1038477,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2339,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/通用/77626b01b243e9540d362dd22c1c1ab2.jpg": {
+      "category": "插画",
+      "subcategory": "",
+      "filename": "77626b01b243e9540d362dd22c1c1ab2.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 505587,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2341,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/通用/77626b01bbc3ac4ee351e5185ac6d88f.jpg": {
+      "category": "插画",
+      "subcategory": "",
+      "filename": "77626b01bbc3ac4ee351e5185ac6d88f.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 328849,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/通用/8f7447bd6df94c6eb79095423c64290f.jpeg": {
+      "category": "插画",
+      "subcategory": "",
+      "filename": "8f7447bd6df94c6eb79095423c64290f.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2987705,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1771,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/公主/3977bab8b1874bb9916afca172fd2a90.jpeg": {
+      "category": "插画",
+      "subcategory": "公主",
+      "filename": "3977bab8b1874bb9916afca172fd2a90.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4134590,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1728,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/氛围感/8efee692b5244781aebf0cbcda127ed8.jpeg": {
+      "category": "插画",
+      "subcategory": "氛围感",
+      "filename": "8efee692b5244781aebf0cbcda127ed8.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5304313,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/氛围感/77626b015d709b20bbcc3fc7c0e1b9e4.jpg": {
+      "category": "插画",
+      "subcategory": "氛围感",
+      "filename": "77626b015d709b20bbcc3fc7c0e1b9e4.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 358495,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/氛围感/921e05f238d246299ecf02b4a9e7a92f.jpeg": {
+      "category": "插画",
+      "subcategory": "氛围感",
+      "filename": "921e05f238d246299ecf02b4a9e7a92f.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3962229,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1714,
+        "height": 3839,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/五路财/52ed5d47f8ae49cca052569b58231189.jpeg": {
+      "category": "插画",
+      "subcategory": "五路财",
+      "filename": "52ed5d47f8ae49cca052569b58231189.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6843808,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/动漫/91a54259731244e6b5f0fc1b444edbb1.jpeg": {
+      "category": "插画",
+      "subcategory": "动漫",
+      "filename": "91a54259731244e6b5f0fc1b444edbb1.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3198908,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/动漫/9c1f9ab9f2a94bfdbc84ffc560302856.jpeg": {
+      "category": "插画",
+      "subcategory": "动漫",
+      "filename": "9c1f9ab9f2a94bfdbc84ffc560302856.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3938480,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/动漫/77626b011ba9bc162d634f69bb834c55.jpg": {
+      "category": "插画",
+      "subcategory": "动漫",
+      "filename": "77626b011ba9bc162d634f69bb834c55.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 121792,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/动漫/3c0d67a412024147af69048ec51622e9.jpeg": {
+      "category": "插画",
+      "subcategory": "动漫",
+      "filename": "3c0d67a412024147af69048ec51622e9.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3743270,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/动漫/77626b01b86f86516e0b33a04c3c7f82.jpg": {
+      "category": "插画",
+      "subcategory": "动漫",
+      "filename": "77626b01b86f86516e0b33a04c3c7f82.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1528157,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/动漫/77626b01ad2d15fd167ec1cd7308bc28.jpg": {
+      "category": "插画",
+      "subcategory": "动漫",
+      "filename": "77626b01ad2d15fd167ec1cd7308bc28.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 317781,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/动漫/48cb7e79885b4634a50b1af0ccc89fd2.jpeg": {
+      "category": "插画",
+      "subcategory": "动漫",
+      "filename": "48cb7e79885b4634a50b1af0ccc89fd2.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3220452,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/动漫/51b75d4dbaa041f2a91c87a91d4e4924.jpeg": {
+      "category": "插画",
+      "subcategory": "动漫",
+      "filename": "51b75d4dbaa041f2a91c87a91d4e4924.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3328444,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1775,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/动漫/134ba71360a74a51815c2965a95e4fee.jpeg": {
+      "category": "插画",
+      "subcategory": "动漫",
+      "filename": "134ba71360a74a51815c2965a95e4fee.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6542582,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2160,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/动漫/4b3f7cd08a3944ba933397b1ac91300a.jpeg": {
+      "category": "插画",
+      "subcategory": "动漫",
+      "filename": "4b3f7cd08a3944ba933397b1ac91300a.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6233321,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2160,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/77626b0145d9c0997cfa387448284a88.jpg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "77626b0145d9c0997cfa387448284a88.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 832603,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/2e8958faaed5421fbe399694b4d3fd56.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "2e8958faaed5421fbe399694b4d3fd56.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5846314,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/77626b011dd2e9394ea04235061d5e04.jpg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "77626b011dd2e9394ea04235061d5e04.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 543582,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/87f478fadb1e48abbde68900ee1b9900.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "87f478fadb1e48abbde68900ee1b9900.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1883052,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/5d53fb647f3a4302a7600c3d5ca73e2c.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "5d53fb647f3a4302a7600c3d5ca73e2c.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3205776,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/359a02cb34744fc3bfcc5bd7cca8f691.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "359a02cb34744fc3bfcc5bd7cca8f691.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5103333,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2449,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/1aeb6e003af749ecba1f4a8b5fcb65aa.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "1aeb6e003af749ecba1f4a8b5fcb65aa.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3112680,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1823,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/03ca2a9a5d824c06abdebc96474fc35d.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "03ca2a9a5d824c06abdebc96474fc35d.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2978832,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/6d4108ecbd624f00b3127381b8af6d94.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "6d4108ecbd624f00b3127381b8af6d94.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5238060,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/422d490f08c746aa868182326d7e64d7.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "422d490f08c746aa868182326d7e64d7.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2448249,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1823,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/1eb0851d1a2c422bbb494126a34a6102.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "1eb0851d1a2c422bbb494126a34a6102.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2486868,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2155,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/6efb9a4358ca4f7db7a8c213e2191a77.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "6efb9a4358ca4f7db7a8c213e2191a77.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6841549,
+      "format": "jpeg",
+      "resolution": {
+        "width": 5152,
+        "height": 6440,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/85a57bb8c21a46479f347e73be438fd8.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "85a57bb8c21a46479f347e73be438fd8.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1477303,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1773,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/2828d70e4ad645fb8580daae0a5a6c99.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "2828d70e4ad645fb8580daae0a5a6c99.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3743481,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/77626b013c57f376ba56c99f1d39866a.jpg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "77626b013c57f376ba56c99f1d39866a.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 305356,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/77626b01c0ff992d56fc1590d580f1aa.jpg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "77626b01c0ff992d56fc1590d580f1aa.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 431457,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2339,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/创意/72d3434c736d491992244caab1e1d01e.jpeg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "72d3434c736d491992244caab1e1d01e.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 548639,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/清新/6e4ef047a1aa45d8b0c1b09518a066c4.jpeg": {
+      "category": "插画",
+      "subcategory": "清新",
+      "filename": "6e4ef047a1aa45d8b0c1b09518a066c4.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2870097,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/萌宠/0483b490f78a4f95bab079ed7c9d67ce.jpeg": {
+      "category": "插画",
+      "subcategory": "萌宠",
+      "filename": "0483b490f78a4f95bab079ed7c9d67ce.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6238566,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1775,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/萌宠/77626b010e820702c5a54ca5803ecc2d.jpg": {
+      "category": "插画",
+      "subcategory": "萌宠",
+      "filename": "77626b010e820702c5a54ca5803ecc2d.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 147416,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/萌宠/5b28fbf20ef841f5b88143c2e4fdee45.jpeg": {
+      "category": "插画",
+      "subcategory": "萌宠",
+      "filename": "5b28fbf20ef841f5b88143c2e4fdee45.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6192284,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2162,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/萌宠/8ae42b0c04694ceaaea9278c3f9407db.jpeg": {
+      "category": "插画",
+      "subcategory": "萌宠",
+      "filename": "8ae42b0c04694ceaaea9278c3f9407db.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3536975,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1766,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/古装/45cbf4c974e44fd59f15fe5738169ae2.jpeg": {
+      "category": "插画",
+      "subcategory": "古装",
+      "filename": "45cbf4c974e44fd59f15fe5738169ae2.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2391504,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/古装/3779616eb7cc4b8595e742c7f066aa54.jpeg": {
+      "category": "插画",
+      "subcategory": "古装",
+      "filename": "3779616eb7cc4b8595e742c7f066aa54.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5252953,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1774,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/插画/古装/95ef654852a84e97afa262510292bf26.jpeg": {
+      "category": "插画",
+      "subcategory": "古装",
+      "filename": "95ef654852a84e97afa262510292bf26.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4389851,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1663,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/IP形象/5892dea17d4440d7b40969d9ef28dd11.jpeg": {
+      "category": "动漫",
+      "subcategory": "IP形象",
+      "filename": "5892dea17d4440d7b40969d9ef28dd11.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3567991,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1774,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/蜘蛛侠/0e16bb7600e34eb3a3c4e6b835b85f52.jpeg": {
+      "category": "动漫",
+      "subcategory": "蜘蛛侠",
+      "filename": "0e16bb7600e34eb3a3c4e6b835b85f52.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 935452,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2161,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/蜘蛛侠/7a9660b8f69d4989a1aa0ea09dc954b8.jpeg": {
+      "category": "动漫",
+      "subcategory": "蜘蛛侠",
+      "filename": "7a9660b8f69d4989a1aa0ea09dc954b8.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5094987,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1774,
+        "height": 3839,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/蜘蛛侠/77626b014ddca9c5660f4b0139c84eb6.jpg": {
+      "category": "动漫",
+      "subcategory": "蜘蛛侠",
+      "filename": "77626b014ddca9c5660f4b0139c84eb6.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 430011,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/蜘蛛侠/77626b013f12f790f14bf38f3125e503.jpg": {
+      "category": "动漫",
+      "subcategory": "蜘蛛侠",
+      "filename": "77626b013f12f790f14bf38f3125e503.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 524433,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2343,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/Hello Kitty/15640a98a5ff4e52bea8f2d17c850ea6.jpeg": {
+      "category": "动漫",
+      "subcategory": "Hello Kitty",
+      "filename": "15640a98a5ff4e52bea8f2d17c850ea6.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5259130,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1774,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/Hello Kitty/7f28b46641ac478ea354c72d9f29e9c9.jpeg": {
+      "category": "动漫",
+      "subcategory": "Hello Kitty",
+      "filename": "7f28b46641ac478ea354c72d9f29e9c9.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6571686,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/七龙珠/7672cafd0be54faebbdf54b01fbc50c3.jpeg": {
+      "category": "动漫",
+      "subcategory": "七龙珠",
+      "filename": "7672cafd0be54faebbdf54b01fbc50c3.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5194503,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2161,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/七龙珠/56379f2dbef64804a59db48a74e94afd.jpeg": {
+      "category": "动漫",
+      "subcategory": "七龙珠",
+      "filename": "56379f2dbef64804a59db48a74e94afd.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3906554,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2228,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/七龙珠/7e9e8d68632f49b79c80b92a63a8c7f8.jpeg": {
+      "category": "动漫",
+      "subcategory": "七龙珠",
+      "filename": "7e9e8d68632f49b79c80b92a63a8c7f8.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6759263,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1966,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/七龙珠/77626b01979826ebb4a3c82b1cfedf8f.jpg": {
+      "category": "动漫",
+      "subcategory": "七龙珠",
+      "filename": "77626b01979826ebb4a3c82b1cfedf8f.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 271550,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2341,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/七龙珠/91e9498ae05c428a97cd092982032b6d.jpeg": {
+      "category": "动漫",
+      "subcategory": "七龙珠",
+      "filename": "91e9498ae05c428a97cd092982032b6d.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4189845,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2160,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/七龙珠/77626b01ce9d2c5e37ad0fe673ec6ef8.jpg": {
+      "category": "动漫",
+      "subcategory": "七龙珠",
+      "filename": "77626b01ce9d2c5e37ad0fe673ec6ef8.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 379032,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2418,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/3be0c20ff5284b9da34ca9000be28fba.JPG": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "3be0c20ff5284b9da34ca9000be28fba.JPG",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 192834,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2400,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/081ce976e3864dd08463d3978ddda037.jpeg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "081ce976e3864dd08463d3978ddda037.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3791295,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1773,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/1b9665b13c2443efb781225caa1442b2.jpeg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "1b9665b13c2443efb781225caa1442b2.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2626278,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/7d7baba8030241eebf325a03d8b322b7.jpeg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "7d7baba8030241eebf325a03d8b322b7.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 437041,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/77626b016bea40efb585ea16828708d0.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "77626b016bea40efb585ea16828708d0.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 288822,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2348,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/688ffc7123254b15bf8a4a916127992b.jpeg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "688ffc7123254b15bf8a4a916127992b.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2388414,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2164,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/3969ab74ed50403fb4ca49cf41121c1d.jpeg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "3969ab74ed50403fb4ca49cf41121c1d.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3323412,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/77626b014b959f04fb3389be39c6d909.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "77626b014b959f04fb3389be39c6d909.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 432183,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2336,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/14a8a26ad9944da4ad8b354abdc81d2f.jpeg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "14a8a26ad9944da4ad8b354abdc81d2f.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4491145,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2150,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/77626b01fdaf2bffdce603ea0d6108eb.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "77626b01fdaf2bffdce603ea0d6108eb.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 235994,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/27b1464cea6d434baefbf1e4c138ff42.jpeg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "27b1464cea6d434baefbf1e4c138ff42.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 7484481,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1966,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/2077f7c320c44385b071e4d737ae1b94.jpeg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2077f7c320c44385b071e4d737ae1b94.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3475056,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2816,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/77626b01387c76d4cc360bf3f03d363f.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "77626b01387c76d4cc360bf3f03d363f.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 710215,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/75f0c8c2ae41485d931dfe7362fc4b6c.jpeg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "75f0c8c2ae41485d931dfe7362fc4b6c.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6272760,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1771,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/公主/77626b018f01055815bcf57b71bd7b0f.jpg": {
+      "category": "动漫",
+      "subcategory": "公主",
+      "filename": "77626b018f01055815bcf57b71bd7b0f.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 404395,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/人像/9450e2da920f45c484b3f351d98c3fb4.jpeg": {
+      "category": "动漫",
+      "subcategory": "人像",
+      "filename": "9450e2da920f45c484b3f351d98c3fb4.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3175409,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1712,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/人像/77626b01ff255a50d7d595062c4f5095.jpg": {
+      "category": "动漫",
+      "subcategory": "人像",
+      "filename": "77626b01ff255a50d7d595062c4f5095.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 494042,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2160,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/人像/95d2b9b966b94ffdb0974160bb471aad.jpeg": {
+      "category": "动漫",
+      "subcategory": "人像",
+      "filename": "95d2b9b966b94ffdb0974160bb471aad.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5057641,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2161,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/人像/1b9c4e25cfa4438bb7d564c79925e097.jpeg": {
+      "category": "动漫",
+      "subcategory": "人像",
+      "filename": "1b9c4e25cfa4438bb7d564c79925e097.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 6368395,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1975,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/人像/0ee59f3296534e14ac2b0297aba1e664.jpeg": {
+      "category": "动漫",
+      "subcategory": "人像",
+      "filename": "0ee59f3296534e14ac2b0297aba1e664.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3330674,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/人像/79a655a14d2a4ff4b9ac26cc8accb865.jpeg": {
+      "category": "动漫",
+      "subcategory": "人像",
+      "filename": "79a655a14d2a4ff4b9ac26cc8accb865.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3144390,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/多啦A梦/77626b011eeec3e59e504414f4293119.jpg": {
+      "category": "动漫",
+      "subcategory": "多啦A梦",
+      "filename": "77626b011eeec3e59e504414f4293119.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1395461,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/多啦A梦/77626b01449bc2f0c30edf9f3918b8ff.jpg": {
+      "category": "动漫",
+      "subcategory": "多啦A梦",
+      "filename": "77626b01449bc2f0c30edf9f3918b8ff.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 367960,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/多啦A梦/22859fb93da647c487fc96c6e46b7c60.jpeg": {
+      "category": "动漫",
+      "subcategory": "多啦A梦",
+      "filename": "22859fb93da647c487fc96c6e46b7c60.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3416882,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/奥特曼/1b9e39d687ef4b81b6ba4cbbc610893e.jpeg": {
+      "category": "动漫",
+      "subcategory": "奥特曼",
+      "filename": "1b9e39d687ef4b81b6ba4cbbc610893e.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2176818,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/奥特曼/0fe6029e8bde41bc947e7557f0e8b412.jpeg": {
+      "category": "动漫",
+      "subcategory": "奥特曼",
+      "filename": "0fe6029e8bde41bc947e7557f0e8b412.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4498727,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1816,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/奥特曼/822cb84064c748c9b7197e797af59766.PNG": {
+      "category": "动漫",
+      "subcategory": "奥特曼",
+      "filename": "822cb84064c748c9b7197e797af59766.PNG",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 117886,
+      "format": "png",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/猫咪/3c7327468e3d4244a8e07cdd62df615b.jpeg": {
+      "category": "动漫",
+      "subcategory": "猫咪",
+      "filename": "3c7327468e3d4244a8e07cdd62df615b.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2174005,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1774,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/猫咪/77626b01c2262ae31e136791d25a97a8.jpg": {
+      "category": "动漫",
+      "subcategory": "猫咪",
+      "filename": "77626b01c2262ae31e136791d25a97a8.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 217644,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2418,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/动漫/557d4b1568a14013810a35014ce35fa8.jpeg": {
+      "category": "动漫",
+      "subcategory": "动漫",
+      "filename": "557d4b1568a14013810a35014ce35fa8.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2494220,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/动漫/049e66cfc36f4bdea712b33677289141.jpeg": {
+      "category": "动漫",
+      "subcategory": "动漫",
+      "filename": "049e66cfc36f4bdea712b33677289141.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1593705,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/动漫/808f3ca6dbd549b4b7b97b2d3c7fa70f.jpeg": {
+      "category": "动漫",
+      "subcategory": "动漫",
+      "filename": "808f3ca6dbd549b4b7b97b2d3c7fa70f.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3085860,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2162,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/海贼王/77626b0197f5a9ce67d49a701d44d9fc.jpg": {
+      "category": "动漫",
+      "subcategory": "海贼王",
+      "filename": "77626b0197f5a9ce67d49a701d44d9fc.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 252634,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/海贼王/77626b01988e4b7637f76d0294ee1725.jpg": {
+      "category": "动漫",
+      "subcategory": "海贼王",
+      "filename": "77626b01988e4b7637f76d0294ee1725.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 261529,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1929,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/海贼王/8c3e868e8def4ac290728750f661611e.jpeg": {
+      "category": "动漫",
+      "subcategory": "海贼王",
+      "filename": "8c3e868e8def4ac290728750f661611e.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1179052,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2865,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/海贼王/5aacdab214b24402a3a6d41b5c8cd683.jpeg": {
+      "category": "动漫",
+      "subcategory": "海贼王",
+      "filename": "5aacdab214b24402a3a6d41b5c8cd683.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5797781,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1966,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/灌篮高手/51a725ed36db4a72aa31dcfc61cae114.png": {
+      "category": "动漫",
+      "subcategory": "灌篮高手",
+      "filename": "51a725ed36db4a72aa31dcfc61cae114.png",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1879398,
+      "format": "png",
+      "resolution": {
+        "width": 2160,
+        "height": 4854,
+        "label": "4K+",
+        "type": "warning"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/灌篮高手/6fdbd4a39faf43b798aac3c69d8b59d5.jpeg": {
+      "category": "动漫",
+      "subcategory": "灌篮高手",
+      "filename": "6fdbd4a39faf43b798aac3c69d8b59d5.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3709954,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/火影忍者/324f29506ddd4cc98209a698dce10e4e.jpeg": {
+      "category": "动漫",
+      "subcategory": "火影忍者",
+      "filename": "324f29506ddd4cc98209a698dce10e4e.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5240422,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2160,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/火影忍者/1b554a34f8f24f06912505f6cc6f6a35.jpeg": {
+      "category": "动漫",
+      "subcategory": "火影忍者",
+      "filename": "1b554a34f8f24f06912505f6cc6f6a35.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3475592,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2160,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/火影忍者/266635dcc4714c4fb13512204af5d6a7.jpeg": {
+      "category": "动漫",
+      "subcategory": "火影忍者",
+      "filename": "266635dcc4714c4fb13512204af5d6a7.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5956440,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2879,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/火影忍者/0bafda4023bc4c329b9a513afcbfdfa6.jpeg": {
+      "category": "动漫",
+      "subcategory": "火影忍者",
+      "filename": "0bafda4023bc4c329b9a513afcbfdfa6.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5790066,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2160,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/火影忍者/41d2a39fc3b647ac881ae3a6a0206962.jpeg": {
+      "category": "动漫",
+      "subcategory": "火影忍者",
+      "filename": "41d2a39fc3b647ac881ae3a6a0206962.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 7758423,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2149,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/火影忍者/4afa474105f94d818a1cc49cad708175.jpeg": {
+      "category": "动漫",
+      "subcategory": "火影忍者",
+      "filename": "4afa474105f94d818a1cc49cad708175.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 5195435,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2160,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/火影忍者/9a1ca3e1cc8a48d8a247fa8de14d3476.jpeg": {
+      "category": "动漫",
+      "subcategory": "火影忍者",
+      "filename": "9a1ca3e1cc8a48d8a247fa8de14d3476.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4431809,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1776,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/火影忍者/1008735aad54443295dba8487dea6ab1.jpeg": {
+      "category": "动漫",
+      "subcategory": "火影忍者",
+      "filename": "1008735aad54443295dba8487dea6ab1.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2569051,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/卡通角色/77626b0195139e45f4686c8096c3ac5e.jpg": {
+      "category": "动漫",
+      "subcategory": "卡通角色",
+      "filename": "77626b0195139e45f4686c8096c3ac5e.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 891952,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/卡通角色/15bc5261258b4197bd038cd9b32c8792.jpeg": {
+      "category": "动漫",
+      "subcategory": "卡通角色",
+      "filename": "15bc5261258b4197bd038cd9b32c8792.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4483590,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2160,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/动漫/卡通角色/40723c6f4aee440fb6a35f38f4fc7b0f.jpeg": {
+      "category": "动漫",
+      "subcategory": "卡通角色",
+      "filename": "40723c6f4aee440fb6a35f38f4fc7b0f.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4753190,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1966,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/创意/文字/77626b011747055c3024db75778ffc27.jpg": {
+      "category": "创意",
+      "subcategory": "文字",
+      "filename": "77626b011747055c3024db75778ffc27.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 159866,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/通用/77626b01dd808a406d38ce313029b208.jpg": {
+      "category": "萌宠",
+      "subcategory": "",
+      "filename": "77626b01dd808a406d38ce313029b208.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 753880,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/通用/1ca7995c92ac4a34a154e90d3a148fae.jpeg": {
+      "category": "萌宠",
+      "subcategory": "",
+      "filename": "1ca7995c92ac4a34a154e90d3a148fae.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4138473,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/85b90809370f4e47ad95223b5729b61b.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "85b90809370f4e47ad95223b5729b61b.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3826099,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1726,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/77626b0149cdac63ef87837608d15e5c.jpg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "77626b0149cdac63ef87837608d15e5c.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 402347,
+      "format": "jpg",
+      "resolution": {
+        "width": 1079,
+        "height": 1915,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/510dec29da8641408b5520c85a610f73.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "510dec29da8641408b5520c85a610f73.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4643758,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1821,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/70346cdeb0cb481193d1c017a7713570.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "70346cdeb0cb481193d1c017a7713570.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3551401,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/30ff57f559e340468f6ddc850bf1902e.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "30ff57f559e340468f6ddc850bf1902e.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4357381,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1731,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/77626b01d73a93efe65c94de1ce221f3.jpg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "77626b01d73a93efe65c94de1ce221f3.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 222255,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/208c1ae26af04eb28262654e72e27dc1.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "208c1ae26af04eb28262654e72e27dc1.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3941939,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1821,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/77626b01b7d1d69b5d7a033b6c62f0bd.jpg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "77626b01b7d1d69b5d7a033b6c62f0bd.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 437925,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/77626b0131d7dbaab0ee53cdac62b562.jpg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "77626b0131d7dbaab0ee53cdac62b562.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 678478,
+      "format": "jpg",
+      "resolution": {
+        "width": 1079,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/77626b011042f8ee6f77b5b46d9846ba.jpg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "77626b011042f8ee6f77b5b46d9846ba.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 200460,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/06e838b98dc14a7db34f8389db3577b5.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "06e838b98dc14a7db34f8389db3577b5.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2917706,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/19c36a9909994d6caca5a840fe12b448.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "19c36a9909994d6caca5a840fe12b448.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3267500,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/000325fe581641d69c153be1a5de2817.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "000325fe581641d69c153be1a5de2817.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4001434,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1821,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/64e542d501e1455b9d621f03d763d211.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "64e542d501e1455b9d621f03d763d211.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2937425,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/77626b01523a53bc7f7e20034b14a744.jpg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "77626b01523a53bc7f7e20034b14a744.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1082500,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2340,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/420eeb8da02f4ec68fadf8f090ab05be.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "420eeb8da02f4ec68fadf8f090ab05be.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3279714,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/77626b016ae58efbcfc346b3e3828ce1.jpg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "77626b016ae58efbcfc346b3e3828ce1.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 657993,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 2347,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/0bdd2abe186e4492af30840bea0f6efd.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "0bdd2abe186e4492af30840bea0f6efd.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2671334,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1767,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/66fcc300ba5d4ef99a03720aedc644c9.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "66fcc300ba5d4ef99a03720aedc644c9.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3421848,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/2ca96c0da84f4108aee5d6cdad94ddc1.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "2ca96c0da84f4108aee5d6cdad94ddc1.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 2819551,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/4454bf2138974d129766050608d85ec3.jpeg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "4454bf2138974d129766050608d85ec3.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 4749457,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2143,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/猫咪/77626b01f52a26d72758bcac9c0f2084.jpg": {
+      "category": "萌宠",
+      "subcategory": "猫咪",
+      "filename": "77626b01f52a26d72758bcac9c0f2084.jpg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 754742,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/萌宠/狗狗/97b6fb2acec74fd99790b7ef56428606.jpeg": {
+      "category": "萌宠",
+      "subcategory": "狗狗",
+      "filename": "97b6fb2acec74fd99790b7ef56428606.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 3073733,
+      "format": "jpeg",
+      "resolution": {
+        "width": 2880,
+        "height": 6144,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
+      }
+    },
+    "wallpaper/mobile/赛车/赛车/64e25ba22a8d4c4b8b17a551a2dab140.jpeg": {
+      "category": "赛车",
+      "subcategory": "赛车",
+      "filename": "64e25ba22a8d4c4b8b17a551a2dab140.jpeg",
+      "createdAt": "2026-11-30 19:19:49",
+      "cdnTag": "v1.5.65",
+      "size": 1163096,
+      "format": "jpeg",
+      "resolution": {
+        "width": 1772,
+        "height": 3840,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "keywords": [],
+        "description": "",
+        "displayTitle": "",
+        "confidence": 0,
+        "model": "filename-inference",
+        "analyzedAt": null
       }
     }
   }
