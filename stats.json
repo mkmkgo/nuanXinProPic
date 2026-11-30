@@ -1,9 +1,9 @@
 {
-  "lastUpdated": 1795993465.579983,
-  "cdnTag": "v1.5.62",
+  "lastUpdated": "2026-11-30 04:56:31",
+  "cdnTag": "v1.5.63",
   "series": {
     "mobile": {
-      "count": 4600,
+      "count": 4823,
       "categories": [
         "人像",
         "动漫",
@@ -27,23 +27,24 @@
         "萌宠",
         "表情包"
       ]
-    },
-    "video": {
-      "count": 7,
-      "categories": [
-        "desktop",
-        "mobile"
-      ]
     }
   },
   "total": {
     "desktop": 0,
-    "mobile": 4600,
-    "avatar": 503,
-    "video": 9,
-    "bing": 2743
+    "mobile": 4823,
+    "avatar": 503
   },
   "releases": [
+    {
+      "tag": "v1.5.63",
+      "date": "2026-11-30",
+      "added": {
+        "desktop": 0,
+        "mobile": 223,
+        "avatar": 0
+      },
+      "publisher": "mkmkgo"
+    },
     {
       "tag": "v1.5.62",
       "date": "2026-11-30",
