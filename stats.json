@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-30 04:56:31",
-  "cdnTag": "v1.5.63",
+  "lastUpdated": 1796014812.725723,
+  "cdnTag": "v1.5.64",
   "series": {
     "mobile": {
       "count": 4823,
@@ -27,14 +27,35 @@
         "萌宠",
         "表情包"
       ]
+    },
+    "video": {
+      "count": 7,
+      "categories": [
+        "desktop",
+        "mobile"
+      ]
     }
   },
   "total": {
     "desktop": 0,
     "mobile": 4823,
-    "avatar": 503
+    "avatar": 503,
+    "video": 9,
+    "bing": 2743
   },
   "releases": [
+    {
+      "tag": "v1.5.64",
+      "date": "2026-11-30",
+      "added": {
+        "desktop": 0,
+        "mobile": 0,
+        "avatar": 0,
+        "video": 0,
+        "bing": 0
+      },
+      "publisher": "github-actions[bot]"
+    },
     {
       "tag": "v1.5.63",
       "date": "2026-11-30",
