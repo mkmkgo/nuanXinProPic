@@ -1,6 +1,6 @@
 {
-  "lastUpdated": 1796320689.906567,
-  "cdnTag": "v1.5.70",
+  "lastUpdated": 1796323503.554911,
+  "cdnTag": "v1.5.71",
   "series": {
     "mobile": {
       "count": 5364,
@@ -45,6 +45,18 @@
     "bing": 2746
   },
   "releases": [
+    {
+      "tag": "v1.5.71",
+      "date": "2026-12-04",
+      "added": {
+        "desktop": 0,
+        "mobile": 0,
+        "avatar": 0,
+        "video": 0,
+        "bing": 0
+      },
+      "publisher": "github-actions[bot]"
+    },
     {
       "tag": "v1.5.70",
       "date": "2026-12-04",
