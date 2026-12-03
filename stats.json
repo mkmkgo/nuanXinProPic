@@ -1,9 +1,9 @@
 {
-  "lastUpdated": 1796221620.905615,
-  "cdnTag": "v1.5.68",
+  "lastUpdated": "2026-12-03 17:49:54",
+  "cdnTag": "v1.5.69",
   "series": {
     "mobile": {
-      "count": 5103,
+      "count": 5364,
       "categories": [
         "人像",
         "动漫",
@@ -14,8 +14,8 @@
         "影视",
         "创意",
         "IP形象",
-        "游戏",
-        "赛车"
+        "赛车",
+        "游戏"
       ]
     },
     "avatar": {
@@ -28,23 +28,24 @@
         "萌宠",
         "表情包"
       ]
-    },
-    "video": {
-      "count": 7,
-      "categories": [
-        "desktop",
-        "mobile"
-      ]
     }
   },
   "total": {
     "desktop": 0,
-    "mobile": 5103,
-    "avatar": 503,
-    "video": 9,
-    "bing": 2745
+    "mobile": 5364,
+    "avatar": 503
   },
   "releases": [
+    {
+      "tag": "v1.5.69",
+      "date": "2026-12-04",
+      "added": {
+        "desktop": 0,
+        "mobile": 261,
+        "avatar": 0
+      },
+      "publisher": "mkmkgo"
+    },
     {
       "tag": "v1.5.68",
       "date": "2026-12-02",
